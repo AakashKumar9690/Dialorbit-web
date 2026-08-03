@@ -1,0 +1,650 @@
+@import './variable.scss';
+
+/*--------------------------------------------------------------
+# Preloader
+--------------------------------------------------------------*/
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  overflow: hidden;
+  background: $primary;
+}
+
+#preloader:before {
+  content: "";
+  position: fixed;
+  top: calc(50% - 30px);
+  left: calc(50% - 30px);
+  border: 6px solid $primary;
+  border-top-color: $white;
+  border-bottom-color: $white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  -webkit-animation: animate-preloader 1s linear infinite;
+  animation: animate-preloader 1s linear infinite;
+}
+
+@-webkit-keyframes animate-preloader {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes animate-preloader {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/*--------------------------------------------------------------
+  # Back to top button
+  --------------------------------------------------------------*/
+.back-to-top {
+  position: fixed;
+  visibility: hidden;
+  opacity: 0;
+  right: 15px;
+  bottom: 15px;
+  z-index: 996;
+  background: $primary;
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  transition: all 0.4s;
+}
+
+.back-to-top i {
+  font-size: 24px;
+  color: $white;
+  line-height: 0;
+}
+
+.back-to-top:hover {
+  background: $secondary;
+  color: $white;
+}
+
+.back-to-top.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+/*--------------------------------------------------------------
+# Home-Banner
+--------------------------------------------------------------*/
+
+.banner {
+  background: linear-gradient(130deg, #0D1E67, #0D1E67);
+  padding-top: 30px;
+
+  .banner_div {
+    display: flex;
+    flex-direction: column;
+    margin: 80px auto 0px auto !important;
+
+    .banner_left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      h1 {
+        color: white;
+        font-size: 37px;
+        font-weight: 700;
+        line-height: 1.5;
+        letter-spacing: .95px;
+        text-shadow: 0px 0px 12.09px rgba(0, 0, 0, 0.13);
+      }
+
+      p {
+        color: white;
+        font-size: 22px;
+        font-weight: 300;
+        text-shadow: 0px 0px 12.09px rgba(0, 0, 0, 0.13);
+      }
+
+      .btn_div {
+        display: inline-block;
+        background-color: $secondary;
+        color: white;
+        text-decoration: none;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0px 3px 1px 1px rgba(0, 0, 0, 0.5);
+        transform: translateY(-4px);
+      }
+    }
+
+    .banner_right img {
+      width: 100%;
+    }
+  }
+}
+
+
+
+
+
+// --------------------------------------------------------------------- //
+
+.iq-btn-round.iq-button.rev-btn {
+  color: $white;
+  font-size: 18px;
+  line-height: 18px;
+  font-weight: 500;
+  height: 50px;
+  padding: 15px 30px;
+  border-radius: 10px;
+  position: absolute;
+  left: 135px;
+  top: 471px;
+  width: 200px;
+}
+
+.iq-btn-round.iq-button.rev-btn:hover {
+  background-color: $secondary;
+  border-radius: 10px;
+  filter: brightness(120%);
+}
+
+/*--------------------------------------------------------------
+ Fancy Box
+--------------------------------------------------------------*/
+
+.iq-fancy-box .iq-img-area {
+  text-align: left !important;
+}
+
+/*style 1*/
+
+/*style 1*/
+.iq-fancy-box-style-1 {
+  width: 300px;
+  max-width: 100%;
+  transition: all 0.5s ease-in-out;
+  background: $white;
+  padding: 15px;
+  border-radius: 7px;
+
+  &:hover .iq-button,
+  &:hover h5,
+  &:hover .fancy-box-content {
+    color: $white !important;
+  }
+
+  &:nth-child(1) .iq-img-area,
+  &:nth-child(1):hover {
+    background-color: #d75632;
+  }
+
+  &:nth-child(2) .iq-img-area,
+  &:nth-child(2):hover {
+    background-color: #e6af45;
+  }
+
+  &:nth-child(3) .iq-img-area,
+  &:nth-child(3):hover {
+    background-color: #89b44b;
+  }
+
+  &:nth-child(4) .iq-img-area,
+  &:nth-child(4):hover {
+    background-color: #5fb49f;
+  }
+
+  &:nth-child(5) .iq-img-area,
+  &:nth-child(5):hover {
+    background-color: #2e7ca6;
+  }
+
+  &:nth-child(6) .iq-img-area,
+  &:nth-child(6):hover {
+    background-color: #a32886;
+  }
+
+  &:nth-child(7) .iq-img-area,
+  &:nth-child(7):hover {
+    background-color: #ed143d;
+  }
+
+  &:nth-child(8) .iq-img-area,
+  &:nth-child(8):hover {
+    background-color: #6a5acd;
+  }
+
+  &:nth-child(9) .iq-img-area,
+  &:nth-child(9):hover {
+    background-color: #708090;
+  }
+
+  &:nth-child(10) .iq-img-area,
+  &:nth-child(10):hover {
+    background-color: #ed143d;
+  }
+
+  &:nth-child(11) .iq-img-area,
+  &:nth-child(11):hover {
+    background-color: #89b44b;
+  }
+}
+
+.iq-fancy-box-style-1 .iq-img-area i {
+  font-size: 60px;
+  color: $secondary;
+}
+
+.iq-fancy-box-style-1 .iq-img-area {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.iq-fancy-box-style-1 .iq-fancy-box-content .iq-fancy-title {
+  // color: $white !important;
+  font-size: 19px;
+  font-weight: 500;
+  font-family: "Roboto";
+  letter-spacing: 0.6px;
+  margin-bottom: 0px;
+  color: $dark;
+}
+
+.iq-fancy-box-style-1 .iq-img-area {
+  width: 45px;
+  height: auto;
+  padding: 10px;
+  margin: auto;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.iq-fancy-box-style-1 .iq-fancy-box-content .fancy-box-content {
+  margin: 0px;
+  font-size: 15px;
+}
+
+.iq-fancy-box-style-1 .iq-fancy-box-content .iq-btn-container {
+  margin-top: 15px;
+}
+
+.iq-fancy-box-style-1 .iq-fancy-box-content .iq-button {
+  margin-top: 0px;
+}
+
+.iq-fancy-box-style-1:hover,
+.iq-fancy-box-style-1.active {
+  // color: $white;
+}
+
+// .iq-fancy-box-style-1:hover .iq-fancy-box-content .iq-fancy-title,
+// .iq-fancy-box-style-1:hover .iq-fancy-box-content .iq-button {
+//   color: $white;
+// }
+
+.iq-fancy-box-style-1 .iq-img-area i,
+.iq-fancy-box-style-1 .iq-img-area img {
+
+  transition: all 0.5s ease-in-out;
+  width: 100%;
+  height: auto;
+}
+
+.iq-fancy-box .iq-img-area {
+  height: auto;
+}
+
+// .iq-fancy-box-style-1:hover .iq-img-area i,
+// .iq-fancy-box-style-1:hover .iq-img-area img,
+// .iq-fancy-box-style-1.active .iq-img-area i,
+// .iq-fancy-box-style-7.active .iq-img-area img {
+//   margin-top: -50px;
+// }
+
+.iq-fancy-box-style-1:hover .iq-img-area img {
+  -moz-transform: rotate(360deg);
+  -webkit-transform: rotate(360deg);
+  -ms--transform: rotate(360deg);
+  transform: rotate(360deg);
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+.iq-resorces {
+  -webkit-box-shadow: 4.871px 34.659px 30px 0px rgba(0, 0, 0, 0.06);
+  -moz-box-shadow: 4.871px 34.659px 30px 0px rgba(0, 0, 0, 0.06);
+  box-shadow: 4.871px 34.659px 30px 0px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f2f2f4;
+  transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -ms-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  border-radius: 10px 10px 10px 10px;
+  overflow: hidden;
+}
+
+.iq-resorces .media-body {
+  padding: 20px 30px;
+}
+
+.iq-resorces .media-body h5.iq-fancy-title {
+  margin-bottom: 10px;
+}
+
+/*---------------------------------------------------------------------
+Counter
+-----------------------------------------------------------------------*/
+
+/*style 1*/
+.iq-counter {
+  padding: 15px;
+}
+
+.iq-counter .iq-counter-icon {
+  color: $dark;
+  margin-bottom: 15px;
+}
+
+.iq-counter .iq-counter-img i {
+  line-height: normal;
+}
+
+.iq-counter i:before {
+  font-size: 60px;
+  line-height: normal;
+}
+
+.iq-counter .iq-counter-info .timer,
+.iq-counter .iq-counter-info .counter-symbol,
+.iq-counter .iq-counter-info .counter-after-content {
+  font-size: 45px;
+  color: $secondary;
+}
+
+.iq-counter .iq-counter-info {
+  margin-bottom: 0;
+  line-height: normal;
+  font-weight: bold;
+}
+
+.iq-counter .counter-content .counter-title-text {
+  margin: 0;
+}
+
+.iq-counter .counter-content .counter-content-text,
+.iq-counter .counter-content .counter-title-text {
+  margin: 10px 0 0;
+  font-weight: normal;
+}
+
+.iq-counter.iq-counter-style-1 {
+  padding: 0;
+  position: relative;
+  margin-bottom: 30px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  border-radius: 6px;
+}
+
+.iq-counter.iq-counter-style-1 .counter-content {
+  min-height: 203px;
+  border: 1px solid #f2f2f4;
+  padding: 45px 30px;
+  background: $white;
+  position: relative;
+  z-index: 1;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  border-radius: 6px;
+}
+
+.iq-counter.iq-counter-style-1 .counter-content .iq-counter-icon {
+  margin-bottom: 15px;
+  font-size: 45px;
+  line-height: 45px;
+}
+
+.iq-counter.iq-counter-style-1 .counter-content .iq-counter-icon i::before {
+  vertical-align: middle;
+}
+
+.iq-counter.iq-counter-style-1 .counter-content .counter-title-text {
+  font-weight: bold;
+}
+
+.iq-counter.iq-counter-style-1 .iq-counter-info {
+  font-weight: normal;
+}
+
+.iq-counter.iq-counter-style-1 .counter-content .counter-content-text {
+  margin-bottom: 0;
+}
+
+.iq-counter.iq-counter-style-1:before {
+  position: absolute;
+  content: "";
+  opacity: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: $primary;
+  transform: rotate(0deg);
+  z-index: -1;
+  transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -ms-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  border-radius: 6px;
+  transform: rotate(0deg);
+}
+
+.iq-counter.iq-counter-style-1:hover:before,
+.iq-counter.iq-counter-style-1.active:before {
+  opacity: 1;
+  transform: rotate(180deg);
+}
+
+.iq-counter.iq-counter-style-1:hover .counter-content .iq-counter-icon,
+.iq-counter.iq-counter-style-1.active .counter-content .iq-counter-icon {
+  color: $secondary;
+}
+
+/*style 2*/
+.iq-counter.iq-counter-style-2 .counter-content .counter-title-text {
+  margin: 0 0 30px;
+  display: block;
+  font-weight: bold;
+  font-size: 26px;
+  color: $dark;
+}
+
+.iq-counter.iq-counter-style-2 .iq-counter-info {
+  font-weight: normal;
+}
+
+.iq-counter.iq-counter-style-2 .counter-content-text {
+  text-transform: uppercase;
+  margin-top: 15px;
+}
+
+
+.iq-counter.iq-counter-style-2 .iq-counter-info .timer,
+.iq-counter.iq-counter-style-2 .iq-counter-info .counter-symbol,
+.iq-counter.iq-counter-style-2 .iq-counter-info .counter-after-content {
+  font-size: 50px;
+  color: $secondary;
+  font-weight: bold;
+}
+
+
+/*--------------------------------------------------------------
+                           Lists
+--------------------------------------------------------------*/
+.iq-list li {
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+.iq-list li:last-child {
+  margin-bottom: 0;
+}
+
+.iq-list-with-icon,
+.iq-list-with-img,
+.iq-list ul {
+  // padding: 0;
+  margin: 0;
+}
+
+.iq-list-with-icon li,
+.iq-list-with-img li {
+  padding-left: 0;
+  list-style: circle;
+  display: flex;
+  color: $white;
+}
+
+.iq-list-with-icon li i,
+.iq-list-with-img li img {
+  margin-right: 10px;
+  color: $secondary;
+  width: auto;
+  height: 100%;
+  margin-top: 10px;
+}
+
+.iq-list.iq-one-column {
+  columns: 1;
+  -webkit-columns: 1;
+  -moz-columns: 1;
+}
+
+.iq-list.iq-two-column {
+  columns: 2;
+  -webkit-columns: 2;
+  -moz-columns: 2;
+}
+
+.iq-list.iq-three-column {
+  columns: 3;
+  -webkit-columns: 3;
+  -moz-columns: 3;
+}
+
+.iq-list.iq-four-column {
+  columns: 4;
+  -webkit-columns: 4;
+  -moz-columns: 4;
+}
+
+.iq-list.iq-five-column {
+  columns: 5;
+  -webkit-columns: 5;
+  -moz-columns: 5;
+}
+
+.iq-list.iq-six-column {
+  columns: 6;
+  -webkit-columns: 6;
+  -moz-columns: 6;
+}
+
+
+
+// --------------------------------  Home Services Css ------------------------------------- //
+
+.media {
+  display: flex;
+
+  img {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+  }
+}
+
+// --------------------------------  Home Prices Css ------------------------------------- //
+
+.price-plan-card {
+  display: grid;
+  grid-template-columns: auto auto auto auto auto;
+  gap: 30px;
+  padding-left: 0px;
+
+  @media(max-width:991px) {
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+  }
+
+  @media(max-width:767px) {
+    grid-template-columns: auto auto;
+  }
+
+  @media(max-width:480px) {
+    grid-template-columns: auto;
+  }
+
+  li {
+    list-style: none;
+
+    h4 {
+      font-size: 42px !important;
+      font-weight: 900;
+      font-family: "Roboto";
+      color: $dark;
+
+      span {
+        font-size: 16px;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+
+.iq-price-service {
+  padding: 20px 15px !important;
+
+  li {
+    text-align: left;
+
+
+    &.add-price {
+      display: block;
+      align-items: center;
+
+      .main {
+        border-radius: 25px;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: normal;
+        color: $secondary;
+        text-align: right;
+        float: right;
+
+      }
+    }
+  }
+}

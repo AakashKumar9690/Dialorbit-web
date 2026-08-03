@@ -1,0 +1,290 @@
+{
+  "home": {
+    "titlepart1": "DialOrbit",
+    "titlepart2": "",
+    "subtitle": "It is helping businesses to intelligently manage callers and for automation",
+    "imgsrc": "/assets/images/main/cloudtalk.png",
+    "showFreeTrial": true
+  },
+  "empty": {
+    "titlepart1": "404",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/cloudtalk.png",
+    "showFreeTrial": false
+  },
+  "about": {
+    "titlepart1": "About",
+    "titlepart2": "Us",
+    "subtitle": "We envision redefining the way businesses communicate and operate.",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": false
+  },
+  "contact": {
+    "titlepart1": "Contact",
+    "titlepart2": "Us",
+    "subtitle": "Want to say hello or find out more?",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": false
+  },
+  "usecases": {
+    "titlepart1": "Use",
+    "titlepart2": "Cases",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "callforwarding": {
+    "titlepart1": "Call",
+    "titlepart2": "Forwarding",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "clicktocall": {
+    "titlepart1": "Click To",
+    "titlepart2": "Call",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "cloudivr": {
+    "titlepart1": "DialOrbit",
+    "titlepart2": "IVR",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "alert": {
+    "titlepart1": "Alerts &",
+    "titlepart2": "Notification",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "missed": {
+    "titlepart1": "Missed Call",
+    "titlepart2": "Service",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "smsapi": {
+    "titlepart1": "SMS ",
+    "titlepart2": "API",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "smsmarketing": {
+    "titlepart1": "SMS",
+    "titlepart2": "Marketing",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "autodialer": {
+    "titlepart1": "Auto ",
+    "titlepart2": "Dialer",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "twofactor": {
+    "titlepart1": "Two Factor ",
+    "titlepart2": "Authentication",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "virturalnumber": {
+    "titlepart1": "Virtural ",
+    "titlepart2": "Number",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "voiceapi": {
+    "titlepart1": "Voice ",
+    "titlepart2": "API",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "industries": {
+    "titlepart1": "Industries",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },  
+  "realestate": {
+    "titlepart1": "Real",
+    "titlepart2": "Estate",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "banking": {
+    "titlepart1": "Banking Fintech And ",
+    "titlepart2": "Insurance",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "advertising": {
+    "titlepart1": "Advertising &",
+    "titlepart2": "Marketing",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "ecommerce": {
+    "titlepart1": "Retail &",
+    "titlepart2": "E-Commerce",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "education": {
+    "titlepart1": "Education",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "it": {
+    "titlepart1": "IT & ",
+    "titlepart2": "BPO",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "ngo": {
+    "titlepart1": "NGO's",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "hospitals": {
+    "titlepart1": "Food &",
+    "titlepart2": "Hospitals",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "healthcare": {
+    "titlepart1": "Healthcare",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "global": {
+    "titlepart1": "Global",
+    "titlepart2": "Business",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "manufacturing": {
+    "titlepart1": "Logistics & ",
+    "titlepart2": "Manufacturing",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "recruitment": {
+    "titlepart1": "Recruitment",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "travel": {
+    "titlepart1": "Travel &",
+    "titlepart2": "tourism",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/usecase.png",
+    "showFreeTrial": false
+  },
+  "apireference": {
+    "titlepart1": "Api ",
+    "titlepart2": "Reference",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": false
+  },
+  "help": {
+    "titlepart1": "Get",
+    "titlepart2": "Help",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": false
+  },
+  "blog": {
+    "titlepart1": "Our",
+    "titlepart2": "Blog",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": false
+  },
+  "blogdetails": {
+    "titlepart1": "Blog",
+    "titlepart2": "Details",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": false
+  },
+  "product": {
+    "titlepart1": "Products",
+    "titlepart2": "",
+    "subtitle": "",
+    "imgsrc": "/assets/images/main/about_us.png",
+    "showFreeTrial": true
+  },
+  "orbitconnect": {
+    "titlepart1": "Orbit",
+    "titlepart2": "Connect",
+    "subtitle": "It is helping businesses to intelligently manage callers and for automation",
+    "imgsrc": "/assets/images/main/cloudtalk.png",
+    "showFreeTrial": true
+  },
+  "orbitserve": {
+    "titlepart1": "Orbit",
+    "titlepart2": "Serve",
+    "subtitle": "Connect to your customers by just one missed call",
+    "imgsrc": "/assets/images/main/cloud_ring.png",
+    "showFreeTrial": true
+  },
+  "orbitflow": {
+    "titlepart1": "Orbit",
+    "titlepart2": "Flow",
+    "subtitle": "Hold travel free meetings from anywhere at anytime",
+    "imgsrc": "/assets/images/main/conference.png",
+    "showFreeTrial": true
+  },
+  "orbitinsight": {
+    "titlepart1": "Orbit",
+    "titlepart2": "Insight",
+    "subtitle": "Simplify customer verification through cloud for your application",
+    "imgsrc": "/assets/images/main/2wa.png",
+    "showFreeTrial": true
+  },
+  "terms_and_conditions": {
+    "titlepart1": "",
+    "titlepart2": "",
+    "subtitle": ""
+  },
+  "privacy_policy": {
+    "titlepart1": "",
+    "titlepart2": "",
+    "subtitle": ""
+  },
+  "refund_policy": {
+    "titlepart1": "",
+    "titlepart2": "",
+    "subtitle": ""
+  }
+}

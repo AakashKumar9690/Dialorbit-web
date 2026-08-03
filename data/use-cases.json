@@ -1,0 +1,1357 @@
+{
+  "callforwarding": {
+    "secone": {
+      "titleone": "Call",
+      "titletwo": "Forwarding",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Call Forwarding solution allows businesses to redirect incoming calls to the right department, agent, or external number without delays. This ensures uninterrupted communication, improves customer experience, and optimizes response times.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC1",
+      "useCaseTitle": "Intelligent Call Forwarding",
+      "primaryActor": "Customer",
+      "stakeholders": [
+        {
+          "head": "Customers :",
+          "item": "Experience seamless call redirection without disruptions."
+        },
+        {
+          "head": "Business Support Teams :",
+          "item": "Ensure efficient call handling and reduced wait times. "
+        },
+        {
+          "head": "IT Administrators :",
+          "item": "Configure and manage call forwarding rules."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Call forwarding rules must be configured in the DialOrbit system.",
+            "Customers must provide their preferred forwarding number if applicable."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A customer calls the business, and the system checks predefined forwarding rules.",
+            "If an agent is unavailable, the call is automatically redirected to an alternative agent or department.",
+            "The customer is connected seamlessly without needing to dial another number."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A customer places a call to the business."
+        },
+        {
+          "itemhead": "",
+          "item": "The system evaluates call forwarding settings based on availability or predefined rules."
+        },
+        {
+          "itemhead": "",
+          "item": "The call is automatically forwarded to the appropriate number (e.g., another agent, department, or external contact)."
+        },
+        {
+          "itemhead": "",
+          "item": "The customer is connected to the new recipient."
+        },
+        {
+          "itemhead": "",
+          "item": "The system logs the call transfer for tracking and reporting."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "No Answer from Forwarded Number :",
+            "item": "If the forwarded number does not answer, the system redirects the call to voicemail or another available recipient."
+          },
+          {
+            "itemhead": "Time-Based Forwarding :",
+            "item": "Calls received outside business hours are forwarded to an alternative number or an after-hours support team."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Invalid Forwarding Number :",
+            "item": "If the forwarding number is incorrect or inactive, the system notifies the administrator and redirects the call to a default recipient."
+          },
+          {
+            "itemhead": "Network Issues :",
+            "item": "If a network failure prevents call forwarding, the system retains the call in a queue and retries after a brief delay."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Continuous or On-Demand :",
+            "item": "Call forwarding can be configured for specific scenarios or applied automatically based on business requirements."
+          }
+        ]
+      }
+    ]
+  },
+  "cloudivr": {
+    "secone": {
+      "titleone": "Cloud ",
+      "titletwo": "IVR",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Cloud IVR solution provides businesses with an intelligent, cloud-based interactive voice response system that automates customer interactions. It allows customers to access self-service options, route calls efficiently, and minimize wait times, leading to improved operational efficiency and customer satisfaction.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC2",
+      "useCaseTitle": "Cloud-Based Interactive Voice Response (IVR) System",
+      "primaryActor": "Customer",
+      "stakeholders": [
+        {
+          "head": "Customers :",
+          "item": "Navigate through self-service options for faster resolutions."
+        },
+        {
+          "head": "Customer Support Teams :",
+          "item": "Handle only critical or complex queries, improving efficiency."
+        },
+        {
+          "head": "Business Owners :",
+          "item": "Automate call management, reduce operational costs, and enhance customer experience."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "The Cloud IVR system must be configured with predefined call flow and menu options.",
+            "Customers should be informed about available self-service options."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A customer calls the business, and the Cloud IVR system greets them with an automated menu.",
+            "The customer selects an option via voice or keypad input.",
+            "Based on the selection, the system provides self-service assistance or routes the call to an agent.",
+            "If self-service is successful, the system ends the call after confirmation."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A customer dials the business contact number."
+        },
+        {
+          "itemhead": "",
+          "item": "The Cloud IVR system plays a greeting message and presents menu options."
+        },
+        {
+          "itemhead": "",
+          "item": "The customer selects an option via keypad or voice recognition."
+        },
+        {
+          "itemhead": "",
+          "item": "The system either provides an automated response or forwards the call to an appropriate department."
+        },
+        {
+          "itemhead": "",
+          "item": "The interaction is logged for reporting and analysis."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Invalid Input :",
+            "item": "If the customer enters an invalid option, the system prompts them to try again or redirects them to an agent."
+          },
+          {
+            "itemhead": "Timeout Handling :",
+            "item": "If no input is received, the system repeats the options and eventually routes the call to a live agent."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "System Downtime :",
+            "item": "If the Cloud IVR system is unavailable, calls are directly routed to live agents."
+          },
+          {
+            "itemhead": "Poor Audio Input :",
+            "item": "If voice input is unclear, the system prompts the customer to use keypad input instead."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Always Active :",
+            "item": "The Cloud IVR system operates 24/7, handling customer interactions efficiently and reducing dependency on live agents."
+          }
+        ]
+      }
+    ]
+  },
+  "twofactor": {
+    "secone": {
+      "titleone": "Two-Factor ",
+      "titletwo": "Authentication (2FA)",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Two-Factor Authentication (2FA) adds an extra layer of security to user accounts by requiring a second verification step beyond just a password. This prevents unauthorized access and ensures data protection for businesses and individuals.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC3",
+      "useCaseTitle": "Secure Access with Two-Factor Authentication",
+      "primaryActor": "User",
+      "stakeholders": [
+        {
+          "head": "Users :",
+          "item": "Ensure secure access to accounts and sensitive information."
+        },
+        {
+          "head": "Businesses :",
+          "item": "Protect systems from unauthorized access and fraud."
+        },
+        {
+          "head": "IT Security Teams :",
+          "item": "Implement and monitor 2FA mechanisms. "
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Users must have a registered phone number or authentication app.",
+            "The system must be configured to send one-time passwords (OTP) via SMS, call, or authentication app."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A user enters their username and password on the login page.",
+            "The system sends a one-time authentication code via SMS, voice call, or authentication app.",
+            "The user enters the received code.",
+            "If the code matches, access is granted. Otherwise, the login attempt is blocked."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A user initiates login with their credentials."
+        },
+        {
+          "itemhead": "",
+          "item": "The system generates and sends a unique verification code."
+        },
+        {
+          "itemhead": "",
+          "item": "The user enters the code in the authentication prompt."
+        },
+        {
+          "itemhead": "",
+          "item": "The system verifies the code and grants access.  "
+        },
+        {
+          "itemhead": "",
+          "item": "The login attempt is logged for security tracking."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Incorrect OTP Entry :",
+            "item": "If the user enters an incorrect OTP, they are prompted to try again or request a new code."
+          },
+          {
+            "itemhead": "Timeout Handling :",
+            "item": "If the user does not enter the code within a set time, the session expires, requiring a new login attempt."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Failed OTP Delivery :",
+            "item": "If the user does not receive the OTP, they can request a resend or verify their registered contact details."
+          },
+          {
+            "itemhead": "Multiple Failed Attempts :",
+            "item": "After multiple incorrect entries, the account is temporarily locked for security reasons."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "On Login or High-Risk Transactions :",
+            "item": "2FA is triggered during login, sensitive transactions, or account recovery."
+          }
+        ]
+      }
+    ]
+  },
+  "alert": {
+    "secone": {
+      "titleone": "Alerts & ",
+      "titletwo": "Notifications",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Alerts & Notifications solution ensures that businesses can send automated, real-time alerts to customers via SMS, email, or voice calls. Whether it’s transactional updates, appointment reminders, or critical alerts, this system enhances communication and customer engagement.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC4",
+      "useCaseTitle": "Automated Alerts & Notifications System",
+      "primaryActor": "User",
+      "stakeholders": [
+        {
+          "head": "Users :",
+          "item": "Receive timely updates, reminders, and alerts."
+        },
+        {
+          "head": "Businesses :",
+          "item": "Keep customers informed and engaged with real-time notifications."
+        },
+        {
+          "head": "IT & Support Teams :",
+          "item": "Manage and monitor notification delivery."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Users must have registered their contact details (phone number or email) to receive notifications.",
+            "The notification system must be configured with predefined message templates and delivery channels."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A predefined event (e.g., account login, transaction, or appointment) triggers a notification.",
+            "The system generates and sends an alert via SMS, email, or voice call.",
+            "The user receives and acknowledges the notification.",
+            "The system logs the notification for tracking and reporting."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A trigger event occurs (e.g., low account balance, booking confirmation)."
+        },
+        {
+          "itemhead": "",
+          "item": "The system generates a message based on predefined templates."
+        },
+        {
+          "itemhead": "",
+          "item": "The alert is sent through the chosen communication channel.."
+        },
+        {
+          "itemhead": "",
+          "item": "The user receives and interacts with the notification if necessary."
+        },
+        {
+          "itemhead": "",
+          "item": "The system records the notification status (delivered, failed, read)."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "User Opt-Out :",
+            "item": "If the user has disabled notifications, the system respects their preference and does not send alerts."
+          },
+          {
+            "itemhead": "Failed Delivery :",
+            "item": "If a notification fails (e.g., incorrect number, email bounce), the system retries or escalates via another channel."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Network Issues :",
+            "item": "If a notification cannot be sent due to network failure, the system retries at a later time."
+          },
+          {
+            "itemhead": "Unregistered Users :",
+            "item": "If the recipient is not registered, the system does not send notifications and logs an error."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "On Demand or Scheduled :",
+            "item": "Alerts & notifications can be triggered by events, sent periodically, or scheduled in advance."
+          }
+        ]
+      }
+    ]
+  },
+  "smsmarketing": {
+    "secone": {
+      "titleone": "SMS ",
+      "titletwo": "Marketing",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s SMS Marketing solution allows businesses to reach their customers instantly with personalized, high-conversion messages. Whether for promotions, new product launches, or reminders, SMS marketing ensures direct and effective communication.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC5",
+      "useCaseTitle": "Targeted SMS Marketing Campaigns",
+      "primaryActor": "Marketing Team",
+      "stakeholders": [
+        {
+          "head": "Customers :",
+          "item": "Receive promotional offers, discounts, and updates."
+        },
+        {
+          "head": "Businesses :",
+          "item": "Engage customers and drive sales through SMS marketing."
+        },
+        {
+          "head": "Marketing Teams :",
+          "item": "Plan, execute, and track SMS campaigns."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Customers must have opted in to receive SMS marketing messages.",
+            "The system must be configured with customer contact lists and campaign messages."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "The marketing team creates a new SMS campaign.",
+            "The system schedules or instantly sends messages to the target audience.",
+            "Customers receive and engage with the SMS (e.g., clicking links, redeeming offers).",
+            "The system tracks message delivery, open rates, and responses."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "Businesses create an SMS campaign with a custom message."
+        },
+        {
+          "itemhead": "",
+          "item": "The system filters the target audience based on preferences and history."
+        },
+        {
+          "itemhead": "",
+          "item": "The campaign is sent to selected customers via SMS."
+        },
+        {
+          "itemhead": "",
+          "item": "Customers interact with the message (click, reply, or take action)."
+        },
+        {
+          "itemhead": "",
+          "item": "The system tracks responses and provides insights for future campaigns."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Opt-Out Requests :",
+            "item": "Customers can unsubscribe from SMS marketing by replying with a specific keyword (e.g., STOP)"
+          },
+          {
+            "itemhead": "Message Delivery Failure :",
+            "item": "If an SMS fails to deliver, the system retries or marks it as undelivered."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Invalid Contact Details :",
+            "item": "If a number is incorrect or inactive, the system does not send messages and logs an error."
+          },
+          {
+            "itemhead": "Regulatory Compliance Issues :",
+            "item": "SMS campaigns must comply with local regulations to avoid legal penalties."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "As Needed or Scheduled :",
+            "item": "Businesses can send one-time promotions, automated follow-ups, or recurring campaign messages."
+          }
+        ]
+      }
+    ]
+  },
+  "voiceapi": {
+    "secone": {
+      "titleone": "Voice ",
+      "titletwo": "API",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Voice API enables businesses to automate voice calls, interact with customers through IVR, and send real-time voice notifications. With seamless integration, businesses can enhance customer engagement, streamline operations, and improve service efficiency",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC6",
+      "useCaseTitle": "Automate and Enhance Communication with Voice API",
+      "primaryActor": "Developers / Businesses",
+      "stakeholders": [
+        {
+          "head": "Businesses :",
+          "item": "Automate voice interactions for customer engagement."
+        },
+        {
+          "head": "Developers :",
+          "item": "Integrate voice capabilities into applications and services."
+        },
+        {
+          "head": "Customers :",
+          "item": "Receive automated voice calls for updates, reminders, and support."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "The system must have access to customer phone numbers and necessary permissions.",
+            "API integration must be configured in the business application."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A trigger event initiates an automated voice call.",
+            "The Voice API generates a call with a pre-recorded or dynamic message.",
+            "The customer receives the call and interacts via keypad or voice input.",
+            "The system logs call responses and records necessary actions."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A business application triggers the Voice API."
+        },
+        {
+          "itemhead": "",
+          "item": "The system dials the customer and plays an automated message.  "
+        },
+        {
+          "itemhead": "",
+          "item": "Customers interact with the call using voice or keypad inputs."
+        },
+        {
+          "itemhead": "",
+          "item": "The system processes the response and takes action (e.g., forwarding the call, recording feedback)."
+        },
+        {
+          "itemhead": "",
+          "item": "Call logs are stored for reporting and analytics."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Missed Call Handling :",
+            "item": "If the customer does not answer, the system can retry or send a follow-up SMS."
+          },
+          {
+            "itemhead": "Language Preferences   :",
+            "item": "The Voice API detects customer language preferences and plays messages accordingly."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Network Issues :",
+            "item": "If the call cannot be completed, the system logs the failure and retries later."
+          },
+          {
+            "itemhead": "Invalid Contact Details :",
+            "item": "If the number is incorrect, the system marks it as undeliverable and updates the database."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Real-Time or Scheduled :",
+            "item": "Businesses can trigger calls based on events or set up scheduled voice campaigns."
+          }
+        ]
+      }
+    ]
+  },
+  "virturalnumber": {
+    "secone": {
+      "titleone": "Virtual ",
+      "titletwo": "Number",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Virtual Number solution allows businesses to establish a professional communication system without physical phone lines. With local, toll-free, and international numbers, businesses can improve customer reach, enhance privacy, and manage calls more efficiently.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC7",
+      "useCaseTitle": "Enable Seamless Communication with Virtual Numbers",
+      "primaryActor": "Businesses / Call Centers",
+      "stakeholders": [
+        {
+          "head": "Businesses :",
+          "item": "Use virtual numbers for professional communication and customer support."
+        },
+        {
+          "head": "Customer :",
+          "item": "Connect with businesses easily without geographical restrictions."
+        },
+        {
+          "head": "Sales & Support Teams :",
+          "item": "Handle inbound and outbound calls efficiently."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Businesses must select and configure their virtual number.",
+            "The system must be integrated with call forwarding, IVR, or CRM tools as needed.."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A customer dials the virtual number.",
+            "The system routes the call to the designated team or IVR menu.",
+            "The customer is connected to the right department or agent.",
+            "The system logs the call details for tracking and analysis."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A business assigns a virtual number for customer interactions."
+        },
+        {
+          "itemhead": "",
+          "item": "Customers dial the number from any location."
+        },
+        {
+          "itemhead": "",
+          "item": "The call is routed based on predefined settings (e.g., IVR, call forwarding)."
+        },
+        {
+          "itemhead": "",
+          "item": "The customer is connected to the right agent or receives automated assistance."
+        },
+        {
+          "itemhead": "",
+          "item": "Call details are logged for reporting and analytics."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Call Forwarding to Multiple Devices :",
+            "item": "Calls can be redirected to multiple agents or departments based on availability."
+          },
+          {
+            "itemhead": "Voicemail Handling :",
+            "item": "If no agent is available, the system records a voicemail and notifies the business."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Network or System Downtime :",
+            "item": "If the system is down, calls are routed to backup numbers or voicemail."
+          },
+          {
+            "itemhead": "Unreachable Destination :",
+            "item": "If the designated recipient is unavailable, the system retries or logs the missed call."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "On-Demand :",
+            "item": "Used for customer support, sales inquiries, and business communication daily."
+          }
+        ]
+      }
+    ]
+  },
+  "smsapi": {
+    "secone": {
+      "titleone": "SMS ",
+      "titletwo": "API",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s SMS API enables businesses to send automated, real-time SMS notifications to customers. Whether for OTP verification, promotional messages, or transactional updates, the API ensures reliable and instant delivery.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC8",
+      "useCaseTitle": "Automate Messaging with SMS API",
+      "primaryActor": "Businesses / Developers",
+      "stakeholders": [
+        {
+          "head": "Businesses :",
+          "item": "Automate customer communication with instant SMS notifications."
+        },
+        {
+          "head": "Developers :",
+          "item": "Integrate SMS functionality into applications and services."
+        },
+        {
+          "head": "Customers :",
+          "item": "Receive real-time alerts, promotions, and updates via SMS."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Businesses must integrate the SMS API into their platform.",
+            "Customer consent for SMS communication must be obtained."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A trigger event (e.g., customer transaction, OTP request) activates the SMS API.",
+            "The system generates and sends an automated SMS message.",
+            "The customer receives the SMS and takes the required action.",
+            "The system tracks message delivery and customer response."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A business application triggers the SMS API."
+        },
+        {
+          "itemhead": "",
+          "item": "The API composes and sends a message to the customer's phone number."
+        },
+        {
+          "itemhead": "",
+          "item": "The customer receives and interacts with the message."
+        },
+        {
+          "itemhead": "",
+          "item": "The system logs the SMS delivery status and any responses."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Delivery Failure Handling :",
+            "item": "If an SMS fails, the system retries or notifies the sender."
+          },
+          {
+            "itemhead": "Opt-Out Requests :",
+            "item": "Customers can unsubscribe from SMS services by replying with a keyword (e.g., STOP)."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Invalid Phone Numbers :",
+            "item": "If a number is incorrect, the system does not send the SMS and logs an error."
+          },
+          {
+            "itemhead": "Regulatory Restrictions :",
+            "item": "Messages must comply with SMS regulations to prevent blocking."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Real-Time or Scheduled :",
+            "item": "Businesses can send instant alerts or scheduled SMS campaigns."
+          }
+        ]
+      }
+    ]
+  },
+  "clicktocall": {
+    "secone": {
+      "titleone": "Click to  ",
+      "titletwo": "Call",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Click to Call feature allows website visitors or users to connect with businesses instantly with just one click. This feature provides a seamless way for customers to request immediate assistance, ask questions, or receive support, boosting customer satisfaction and engagement.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC9",
+      "useCaseTitle": "Instant Customer Engagement with Click to Call",
+      "primaryActor": "Businesses / Website Visitors",
+      "stakeholders": [
+        {
+          "head": "Businesses :",
+          "item": "Provide instant access to customer support or sales teams."
+        },
+        {
+          "head": "Customers :",
+          "item": "Engage with businesses immediately by clicking a button to initiate a call."
+        },
+        {
+          "head": "Call Center Agents :",
+          "item": "Answer calls promptly to provide assistance, sales support, or service inquiries"
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "The business must integrate the Click to Call feature into their website or mobile app.",
+            "The business must configure the call routing system to direct the call to the appropriate agent or department."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A customer visits the business’s website or mobile app.",
+            "The customer clicks on the Click to Call button or link.",
+            "The system initiates an outbound call to the customer or routes the call to an available agent.",
+            "The agent answers the call, and the customer is assisted or directed to the appropriate service."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "The customer visits the business website or opens the app."
+        },
+        {
+          "itemhead": "",
+          "item": "The customer clicks on the Click to Call button."
+        },
+        {
+          "itemhead": "",
+          "item": "The system recognizes the request and places the call to the business."
+        },
+        {
+          "itemhead": "",
+          "item": "The call is answered by a live agent or connected to the correct department."
+        },
+        {
+          "itemhead": "",
+          "item": "The customer receives the needed assistance, and the call is logged in the system for follow-up or reporting."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "No Available Agent :",
+            "item": "If no agents are available, the customer can be directed to voicemail or given an option to schedule a callback."
+          },
+          {
+            "itemhead": "Technical Error :",
+            "item": "If the call cannot be completed due to technical issues, the customer receives an error message and is prompted to try again later."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Disconnected or Invalid Phone Number :",
+            "item": "If the customer’s phone number is invalid or disconnected, the system will display an error and request a valid number."
+          },
+          {
+            "itemhead": "System Downtime :",
+            "item": "In case of a system failure or downtime, customers may be informed and given the option to try again after a certain period."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "As Needed :",
+            "item": "Click to Call is used whenever customers want to initiate instant communication with businesses for queries, support, or sales assistance."
+          }
+        ]
+      }
+    ]
+  },
+  "missed": {
+    "secone": {
+      "titleone": "Missed Call  ",
+      "titletwo": "Service",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Missed Call Service offers businesses an efficient way to capture customer intent and initiate follow-up actions. Whether for lead generation, feedback collection, or service inquiries, this service allows businesses to respond quickly to customer missed calls without requiring an immediate conversation.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC10",
+      "useCaseTitle": "Manage Customer Engagement with Missed Call Service",
+      "primaryActor": "Businesses / Call Centers",
+      "stakeholders": [
+        {
+          "head": "Businesses :",
+          "item": "Automatically capture missed calls for follow-up actions."
+        },
+        {
+          "head": "Customers :",
+          "item": "Leave a missed call to initiate a service request or express interest."
+        },
+        {
+          "head": "Call Center Agents :",
+          "item": "Follow up with customers who missed their calls to provide assistance."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Businesses must configure the missed call service and set up automatic responses.",
+            "The business phone system must be linked to the missed call service."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "A customer dials the business number and hangs up before speaking with an agent.",
+            "The system logs the missed call and identifies the customer’s phone number.",
+            "The system automatically triggers a follow-up action, such as an SMS, call back, or email.",
+            "The business takes the appropriate follow-up action based on predefined rules."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "A customer calls the business and the call is missed (e.g., no agent available)."
+        },
+        {
+          "itemhead": "",
+          "item": "The system captures the customer’s phone number and logs the missed call."
+        },
+        {
+          "itemhead": "",
+          "item": "A confirmation or acknowledgment SMS is automatically sent to the customer."
+        },
+        {
+          "itemhead": "",
+          "item": "If necessary, the system triggers an alert or schedules a callback for the customer."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Automated Response via SMS :",
+            "item": "If a customer misses the call, an automated SMS is sent to acknowledge the missed call and offer assistance."
+          },
+          {
+            "itemhead": "Callback Request :",
+            "item": "If the missed call is due to an unavailable agent, the system sends a prompt asking if the customer wants a callback."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "No Service Availability :",
+            "item": "If the system detects no available agents, it can automatically redirect the missed call to voicemail or an alternate number."
+          },
+          {
+            "itemhead": "Invalid Phone Numbers :",
+            "item": "If the system cannot detect a valid phone number from the missed call, a manual follow-up is triggered."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Continuous :",
+            "item": "Businesses can use the missed call service as a regular feature to handle inbound calls, especially during high traffic periods or outside business hours."
+          }
+        ]
+      }
+    ]
+  },
+  "autodialer": {
+    "secone": {
+      "titleone": "Auto  ",
+      "titletwo": "Dialer",
+      "subtitle": "Use Cases",
+      "description": "DialOrbit’s Auto Dialer streamlines the outbound calling process by automatically dialing phone numbers from a preloaded list. This feature ensures that businesses reach more customers in less time, improving operational efficiency and reducing downtime for agents. Whether for sales, marketing, or customer service, the auto dialer increases call throughput.",
+      "srcimg": "/assets/images/talk.webp",
+      "useCaseId": "UC11",
+      "useCaseTitle": "Enhance Call Efficiency with Auto Dialer",
+      "primaryActor": "Businesses / Call Centers",
+      "stakeholders": [
+        {
+          "head": "Businesses :",
+          "item": "Improve call center productivity by automating outbound calls."
+        },
+        {
+          "head": "Call Center Agents :",
+          "item": "Focus on speaking with leads or customers, instead of manually dialing numbers."
+        },
+        {
+          "head": "Customers :",
+          "item": "Receive timely calls regarding services, promotions, or reminders."
+        }
+      ]
+    },
+    "sectwo": {
+      "heading": {
+        "title": "Define",
+        "titleSpan": "Conditions",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "className": "leftbar-section",
+          "title": "Before You Start:",
+          "listItems": [
+            "Businesses must upload a list of customer phone numbers to the auto dialer system.",
+            "The system must be configured to match the business's needs (e.g., sales campaign, reminders, etc.)."
+          ]
+        },
+        {
+          "className": "rightbar-section",
+          "title": "What Happens Next:",
+          "listItems": [
+            "The system loads the customer phone list for dialing.",
+            "The auto dialer dials numbers automatically, connecting available agents with customers.",
+            "If no agent is available, the system queues the call for the next available agent.",
+            "The system logs all call attempts and successful connections."
+          ]
+        }
+      ]
+    },
+    "secthree": {
+      "titleone": "Basic",
+      "titletwo": "Flow",
+      "subtitle": "",
+      "benefits": [
+        {
+          "itemhead": "",
+          "item": "The auto dialer loads the customer contact list."
+        },
+        {
+          "itemhead": "",
+          "item": "The system automatically begins dialing the numbers in the list."
+        },
+        {
+          "itemhead": "",
+          "item": "When a customer answers, the call is routed to an available agent."
+        },
+        {
+          "itemhead": "",
+          "item": "The agent engages with the customer to handle the request or provide information."
+        },
+        {
+          "itemhead": "",
+          "item": "The system logs the call outcome and moves to the next contact in the list."
+        }
+      ],
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "secfour": [
+      {
+        "titleone": "Alternative",
+        "titletwo": "Flows",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "No Answer :",
+            "item": "If the customer does not answer, the system retries the call or marks it as a missed attempt for later follow-up."
+          },
+          {
+            "itemhead": "Busy Line :",
+            "item": "If the line is busy, the system will schedule a retry or skip to the next number in the list."
+          }
+        ]
+      },
+      {
+        "titleone": "Exceptions",
+        "titletwo": "",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "System Error :",
+            "item": "If the auto dialer encounters a technical issue, it pauses and alerts the system administrator."
+          },
+          {
+            "itemhead": "Invalid Number :",
+            "item": "If an invalid or disconnected number is dialed, the system logs the failure and proceeds with the next contact."
+          }
+        ]
+      },
+      {
+        "titleone": "Frequency of",
+        "titletwo": "Use",
+        "subtitle": "",
+        "benefits": [
+          {
+            "itemhead": "Daily :",
+            "item": "Auto dialers are typically used in campaigns, reminders, and customer follow-ups that require large volumes of outbound calls."
+          }
+        ]
+      }
+    ]
+  }
+}

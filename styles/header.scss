@@ -1,0 +1,542 @@
+@import './variable.scss';
+
+/*---------------------------------------------------------------------
+  Header
+-----------------------------------------------------------------------*/
+header {
+  position: fixed;
+  background: transparent;
+  display: inline-block;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  padding: 10px 0;
+  transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -ms-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  // background-color: $primary;
+}
+
+.header-main.menu-open{
+  background-color: $primary;
+}
+
+header .container-fluid {
+  padding: 0 100px;
+}
+
+header .navbar {
+  padding: 0;
+}
+
+header .navbar .navbar-brand {
+  padding: 0;
+}
+
+header .navbar .navbar-brand img {
+  height: 40px;
+  transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -ms-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+
+  @media(max-width:1015px){
+    height: 34px;
+  }
+}
+
+header .navbar .navbar-nav {
+  margin-top: 0;
+  transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -ms-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+}
+
+header .navbar .navbar-nav>li {
+  // margin: 0 40px 0 0;
+  position: relative;
+}
+
+header .navbar .navbar-nav>li:last-child {
+  margin-right: 0;
+}
+
+header .navbar .navbar-nav .nav-item a {
+  color: $white;
+  font-family: 'Comfortaa', sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  padding: 9px;
+}
+
+header .navbar .navbar-nav .nav-item a:hover,
+header .navbar .navbar-nav .nav-item a:focus,
+header .navbar .navbar-nav .nav-item a.active,
+header .navbar .navbar-nav .nav-item a.active:focus,
+header .navbar .navbar-nav .nav-item a.active:hover,
+.navbar-light .navbar-nav .active>.nav-link,
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link.show,
+.navbar-light .navbar-nav .show>.nav-link {
+  color: $secondary;
+  background: none;
+  box-shadow: none;
+}
+
+header .navbar .navbar-nav .nav-item a.active::before,
+header .navbar .navbar-nav .nav-item:hover>a::before,
+header .navbar .navbar-nav .nav-item>a:hover::before {
+  width: 100%;
+}
+
+header .button,
+header .button-line {
+  margin-top: 0;
+  margin-left: 15px;
+}
+
+/*Header Two*/
+header.header2 .navbar .navbar-nav .nav-item a {
+  color: $primary;
+}
+
+header.header2 .sub-main ul li a.iq-btn-outline {
+  color: $secondary;
+}
+
+header.header2 .navbar .navbar-nav .nav-item a:hover,
+header.header2 .navbar .navbar-nav .nav-item a:focus,
+header.header2 .navbar .navbar-nav .nav-item a.active,
+header.header2 .navbar .navbar-nav .nav-item a.active:focus,
+header.header2 .navbar .navbar-nav .nav-item a.active:hover,
+.navbar-light .navbar-nav .active>.nav-link,
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link.show,
+.navbar-light .navbar-nav .show>.nav-link {
+  color: $secondary;
+}
+
+header.header2.menu-sticky {
+  background: $white;
+}
+
+
+
+/* Header sticky */
+header.menu-sticky {
+  position: fixed;
+  padding: 10px 0;
+  box-shadow: 0px 0px 2px 0px $white;
+  background: $primary;
+}
+
+header.menu-sticky .navbar .navbar-brand img {
+  height: 40px;
+}
+
+header .navbar ul li {
+  list-style: none;
+  // margin-right: 30px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  -moz-transition: all 0.3s ease-in-out;
+  -ms-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  -webkit-transition: all 0.3s ease-in-out;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+header li .search-box input[type="search"] {
+  height: 40px;
+  font-size: 18px;
+  display: inline-block;
+  border: none;
+  border-radius: 0;
+  outline: none;
+  padding: 15px 40px 15px 15px;
+  width: 0px;
+  position: absolute;
+  top: -9px;
+  right: 0;
+  background: none;
+  transition: width 0.4s cubic-bezier(0, 0.795, 0, 1);
+  cursor: pointer;
+  z-index: 11;
+  margin: -10px 0 0 0;
+}
+
+header li .search-box {
+  position: relative;
+}
+
+header li .search-box input[type="search"]:focus {
+  width: 250px;
+  z-index: 1;
+  cursor: text;
+  background: $white;
+  z-index: 9;
+  color: rgba(102, 102, 102, 0.6);
+  font-size: 14px;
+}
+
+header li .search-box .search-submit:hover {
+  background: none;
+}
+
+header ul.shop_list {
+  margin-bottom: 0px;
+  margin-left: 30px;
+}
+
+header li .search-box .search-submit {
+  z-index: 10;
+  color: #1e1e1e;
+  padding: 0;
+  height: 40px;
+  width: 40px;
+  display: inline-block;
+  float: right;
+  position: absolute;
+  top: -20px;
+  right: 0;
+  background: none;
+  cursor: pointer;
+  transition: opacity 0.4s ease;
+}
+
+header .navbar ul li i {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 16px;
+  color: #1e1e1e;
+  vertical-align: middle;
+}
+
+header li .search-box .search-submit i,
+header ul.shop_list li.cart-btn .cart_count a i {
+  display: inline-block;
+  color: #1e1e1e;
+}
+
+header .navbar ul li .sub-menu li i {
+  display: block;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  line-height: 28px;
+  font-size: 12px;
+  z-index: 9;
+  color: #1e1e1e;
+  transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  -moz-transition: all 0.3s ease-in-out;
+  -ms-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  -webkit-transition: all 0.3s ease-in-out;
+}
+
+header .navbar ul li .sub-menu li i:before {
+  content: "\f105";
+}
+
+header .navbar ul li .sub-menu li:hover>a {
+  background: $secondary;
+  color: $white;
+}
+
+header .navbar ul li .sub-menu li:hover>i {
+  color: $white;
+}
+
+header ul.shop_list li:last-child {
+  margin-left: 30px;
+  margin-right: 0;
+}
+
+header ul.shop_list li.cart-btn .cart_count a:hover {
+  background: transparent;
+}
+
+header .navbar ul li .sub-menu li:hover,
+header .navbar ul li a:hover,
+header .navbar ul li.current-menu-item a,
+header .navbar ul li.current-menu-parent a,
+header .navbar ul li.current-menu-parent i,
+header .navbar ul li.current-menu-item i {
+  color: $secondary;
+}
+
+header .navbar .sub-main .blue-btn.button {
+  padding: 8px 20px;
+}
+
+header .navbar .sub-main ul.shop_list li .cart_count #mini-cart-count:before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  border-radius: 90px;
+  z-index: -1;
+  right: 0;
+  background: $secondary;
+}
+
+header .navbar .sub-main ul.shop_list li .cart_count #mini-cart-count {
+  position: absolute;
+  top: 0px;
+  right: -14px;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  color: $white;
+  font-size: 12px;
+  text-align: center;
+}
+
+header ul.shop_list {
+  margin-bottom: 0px;
+  margin-left: 60px;
+}
+
+header .navbar .sub-main .blue-btn.button {
+  padding: 8px 20px;
+}
+
+header .navbar .sub-main .blue-btn.button a {
+  font-size: 14px;
+  line-height: 2;
+  padding: 0;
+  color: $white;
+}
+
+/* dropdown */
+header .navbar-expand-lg .navbar-nav .dropdown-menu {
+  padding: 0;
+  min-width: 14rem;
+  border: none;
+  box-shadow: -2px 4px 20px 0px rgba(0, 0, 0, 0.09);
+  margin: 0;
+}
+
+header .navbar .navbar-nav .nav-item a.dropdown-item {
+  padding: 8px 15px;
+  font-size: 14px;
+  color: $primary;
+}
+
+header .navbar .navbar-nav .nav-item a.dropdown-item:hover,
+header .navbar .navbar-nav .nav-item a.dropdown-item.active {
+  color: $white;
+  background: $secondary;
+}
+
+header .dropdown>.dropdown-menu {
+  transition: all 0.5s ease-in-out;
+  transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -ms-transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+  display: none;
+  // -webkit-animation: fade-in-bottom 0.6s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+  // animation: fade-in-bottom 0.6s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+header .dropdown.menu-show>.dropdown-menu {
+  display: block;
+  top: 100%;
+}
+
+header .dropdown-toggle::after {
+  content: "";
+  display: inline-block;
+  font-family: "FontAwesome";
+  border: none;
+  font-size: 12px;
+  line-height: normal;
+  font-weight: bold;
+  vertical-align: baseline;
+}
+
+/* fade-in-bottom*/
+@-webkit-keyframes fade-in-bottom {
+  0% {
+    -webkit-transform: translateY(50px);
+    transform: translateY(50px);
+    opacity: 0;
+  }
+
+  100% {
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in-bottom {
+  0% {
+    -webkit-transform: translateY(50px);
+    transform: translateY(50px);
+    opacity: 0;
+  }
+
+  100% {
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Toggler  Button */
+header .navbar-toggler {
+  padding: 2px 10px;
+  background: $secondary;
+}
+
+header button:focus {
+  outline: none;
+}
+
+header .navbar-toggler .ion-navicon {
+  display: none;
+}
+
+header .menu-btn .line {
+  width: 25px;
+  height: 2px;
+  background-color: $white;
+  display: block;
+  margin: 7px auto;
+  -webkit-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+header .menu-btn {
+  vertical-align: middle;
+}
+
+header .menu-btn:hover {
+  cursor: pointer;
+}
+
+header .menu-btn:hover {
+  cursor: pointer;
+}
+
+header .menu-btn:hover {
+  cursor: pointer;
+}
+
+header #menu-btn.is-active {
+  -webkit-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  -webkit-transition-delay: 0.6s;
+  -o-transition-delay: 0.6s;
+  transition-delay: 0.6s;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+header #menu-btn.is-active .line:nth-child(2) {
+  width: 0px;
+}
+
+header #menu-btn.is-active .line:nth-child(1),
+header #menu-btn.is-active .line:nth-child(3) {
+  -webkit-transition-delay: 0.3s;
+  -o-transition-delay: 0.3s;
+  transition-delay: 0.3s;
+}
+
+header #menu-btn.is-active .line:nth-child(1) {
+  -webkit-transform: translateY(9px);
+  -ms-transform: translateY(9px);
+  -o-transform: translateY(9px);
+  transform: translateY(9px);
+}
+
+header #menu-btn.is-active .line:nth-child(3) {
+  -webkit-transform: translateY(-9px) rotate(90deg);
+  -ms-transform: translateY(-9px) rotate(90deg);
+  -o-transform: translateY(-9px) rotate(90deg);
+  transform: translateY(-9px) rotate(90deg);
+}
+
+/*header button*/
+header .sub-main ul {
+  padding: 0;
+  margin: 0 0 0 0;
+}
+
+header .sub-main ul li {
+  margin-left: 30px;
+  margin-right: 15px;
+}
+
+header .sub-main ul li:last-child {
+  margin-left: 0;
+}
+
+header .sub-main ul li .iq-button {
+  padding: 5px 10px;
+  line-height: inherit;
+  border: 2px solid $secondary;
+  background: $secondary;
+  color: $white;
+}
+
+header .sub-main ul li .iq-button:hover {
+  background: $white;
+  border-color: $white;
+  color: $secondary;
+}
+
+header .sub-main ul li .iq-btn-outline {
+  border-color: $white;
+  background: $white;
+  color: $secondary;
+}
+
+header .sub-main ul li .iq-button.iq-btn-outline:hover {
+  border-color: $secondary;
+  background: $secondary;
+  color: $white;
+}
+
+header .sub-main ul li .iq-btn-link {
+  color: $secondary;
+  background: transparent;
+  color: $secondary;
+  border: none;
+}
+
+header.menu-sticky .main-header .navbar .sub-main ul li .iq-button {
+  line-height: initial;
+}
+
+
+
+@media (max-width: 991.98px) {
+  .sub-main .d-none {
+    display: none !important;
+  }
+}
+
+.navbar-collapse.show{
+  
+}

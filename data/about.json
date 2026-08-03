@@ -1,0 +1,90 @@
+{
+  "secone":{
+      "heading": {
+        "title": "Background",
+        "titleSpan":"",
+        "subtitle": ""
+      },
+      "contents": [
+        {
+          "title": "Our Vision",
+          "description": "We strive to make cloud communication seamless, dependable, and accessible, providing businesses with the tools to engage customers effectively and build lasting relationships."
+        },
+        {
+          "title": "Our Mission",
+          "description": "To empower businesses to adopt cloud technologies that enhance their customer interactions in today’s digital-first world, streamlining communication and optimizing growth."
+        },
+        {
+          "title": "Our History",
+          "description": "Founded in 2016 by two seasoned IT and Business Development experts, DialOrbit started as a small internal IVR solution within their previous companies, Linktel Media Private Limited and Redtons Technologies Private Limited. With a vision to create a stand-alone cloud telephony service, they established DialOrbit. Leveraging their deep industry knowledge and expertise, the founders have built a platform that’s now redefining the future of communication in the cloud."
+        }
+      ]
+    },
+  "sectwo": {
+    "title": "Bringing Business Productivity to New Heights",
+    "description": "Unlike traditional cloud telephony providers that focus solely on basic IVR solutions, DialOrbit brings innovation to the table with our globally usable cloud APIs. These APIs enable developers to create sophisticated communication systems and integrate phone capabilities into web, desktop, and mobile applications. With our platform, businesses can now benefit from a complete communication solution that rivals global standards, boosting productivity and ensuring a seamless customer experience..",
+    "items": [
+      "Multi-Level Security Protocols : Ensuring data protection with cutting-edge security measures.",
+      "Transparent & Affordable Pricing : Honest pricing models that align with your business needs.",
+      "Pay-As-You-Go Flexibility : Only pay for what you use, keeping costs under control.",
+      "Customizable Setup Options : Tailored setups to meet unique business requirements.",
+      "Sleek & User-Friendly Control Panel : A clean and intuitive interface for easy management.",
+      "Developer-Friendly REST APIs : Robust APIs for easy integration and system development."
+    ],
+    "videoUrl": "https://www.youtube.com/"
+  },
+  "secthree": {
+    "title": "About",
+    "titlespan": "DialOrbit",
+    "content": {
+      "main": {
+        "title": "Transforming Communication in the Cloud",
+        "titlespan": "",
+        "image": "/assets/images/icon/about/about.png",
+        "description": "DialOrbit is India’s premier open cloud voice communication platform, revolutionizing the way businesses interact with customers. As a Cloud Telephony company, our mission is to deliver cutting-edge cloud-based telephony solutions, empowering businesses of all sizes to streamline communications, enhance customer experience, and boost efficiency. From public sector institutions to private enterprises and startups, DialOrbit offers a comprehensive range of products tailored to meet diverse business needs, ensuring optimal growth and value for our customers."
+      },
+      "icons": [
+        {
+          "image": "/assets/images/icon/about/faq.png",
+          "title": "FAQ",
+          "link": "/"
+        },
+        {
+          "image": "/assets/images/icon/about/server-status.png",
+          "title": "Server Status",
+          "link": "/"
+        },
+        {
+          "image": "/assets/images/icon/about/documentation.png",
+          "title": "Documentation",
+          "link": "/"
+        },
+        {
+          "image": "/assets/images/icon/about/api.png",
+          "title": "APIs",
+          "link": "/"
+        }
+      ]
+    }
+  },
+  "secfour": [
+    {
+      "id": 1,
+      "quote": "Every incoming call could be your next big business opportunity! At Dialorbit, we empower enterprises with next-generation Hybrid-IVR architecture and cutting-edge cloud solutions, enhancing agility and delivering exceptional user experiences.",
+      "image": "/assets/images/testimonial/01.png",
+      "company": "Client Focus"
+    },
+    {
+      "id": 2,
+      "quote": "Dialorbit enhances your ability to communicate and collaborate by ensuring you connect with the right people at the perfect time, no matter the communication tools you're using or where you are.",
+      "image": "/assets/images/testimonial/02.png",
+      "company": "Adaptability"
+    },
+    {
+      "id": 3,
+      "quote": "Dialorbit is dedicated to delivering communication solutions that are both effortless and impactful, ensuring top-notch performance and reliability. Our focus is on revolutionizing business communications with robust, cloud-based solutions.",
+      "image": "/assets/images/testimonial/03.png",
+      "company": "Reliability"
+    }
+  ]
+}

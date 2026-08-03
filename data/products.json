@@ -1,0 +1,1517 @@
+{
+  "products": [
+    {
+      "title": "Cloud Talk",
+      "image": "/assets/images/icon/products/cloud-talk.png",
+      "description": "Empower your business with seamless, scalable communication. Enjoy high-quality calls, global reach, and 24/7 support anytime, anywhere.",
+      "link": "/products/cloud-talk"
+    },
+    {
+      "title": "Cloud Ring",
+      "image": "/assets/images/icon/products/cloud-ring.png",
+      "description": "Revolutionize customer interactions with our smart IVR system. Enhance efficiency, streamline support, and personalize experiences effortlessly.",
+      "link": "/products/cloud-ring"
+    },
+    {
+      "title": "Cloud Conference",
+      "image": "/assets/images/icon/products/cloud-conference.png",
+      "description": "Elevate your meetings with our seamless platform. Host virtual events, connect globally, share content effortlessly, and enhance collaboration with ease.",
+      "link": "/products/cloud-conference"
+    },
+    {
+      "title": "Two-way Authentication",
+      "image": "/assets/images/icon/products/two-way-authentication.png",
+      "description": "Two-step verification enhances security by adding an extra layer of protection, ensuring your account remains safe and secure.",
+      "link": "/products/two-way-authentication"
+    },
+    {
+      "title": "Cloud Finder",
+      "image": "/assets/images/icon/products/cloud-finder.png",
+      "description": "Discover the perfect cloud solutions for your business needs. Simplify searches, compare services, and find the ideal match effortlessly.",
+      "link": "/products/cloud-finder"
+    },
+    {
+      "title": "Cloud Phone",
+      "image": "/assets/images/icon/products/cloud-phone.png",
+      "description": "Experience seamless, flexible communication with our cloud-based phone system. Enjoy crystal-clear calls, easy integration, and global connectivity for your business needs.",
+      "link": "/products/cloud-phone"
+    }
+  ],
+    "orbitconnect": {
+      "orbitone": {
+        "titleone": "Orbit Connect",
+        "titletwo": "Key Features",
+        "subtitle": "Smarter Tools for Smarter Business",
+        "features": [
+          {
+            "id": 1,
+            "title": "Unified Communication",
+            "description": "Integrate voice, messaging, and collaboration tools into one seamless platform.",
+            "image": "/assets/images/icon/cloud-talk/cloud_blacklist.png",
+            "wowDelay": ".2s"
+          },
+          {
+            "id": 2,
+            "title": "Cloud-Based PBX",
+            "description": "Enjoy flexible, scalable, and secure phone system solutions without physical infrastructure.",
+            "image": "/assets/images/icon/cloud-talk/multi_language_ivr.png",
+            "wowDelay": ".4s"
+          },
+          {
+            "id": 3,
+            "title": "Multi-Level IVR",
+            "description": "Automate customer interactions with interactive voice response menus.",
+            "image": "/assets/images/icon/cloud-talk/time_based_routing.png",
+            "wowDelay": ".6s"
+          },
+          {
+            "id": 4,
+            "title": "Smart Call Routing",
+            "description": "Direct calls to the right team members based on time, location, or skill level.",
+            "image": "/assets/images/icon/cloud-talk/advanced_call_forwarding.png",
+            "wowDelay": ".2s"
+          },
+          {
+            "id": 5,
+            "title": "Click-to-Call",
+            "description": "Enable instant call connections from websites and digital platforms.",
+            "image": "/assets/images/icon/cloud-talk/sticky_member.png",
+            "wowDelay": ".4s"
+          },
+          {
+            "id": 6,
+            "title": "Voicemail-to-Email",
+            "description": "Receive voicemail messages directly in your email inbox for quick follow-ups.",
+            "image": "/assets/images/icon/cloud-talk/in_call_transfer.png",
+            "wowDelay": ".6s"
+          },
+          {
+            "id": 7,
+            "title": "Advanced Call Analytics",
+            "description": "Track performance, monitor call trends, and gain actionable insights.",
+            "image": "/assets/images/icon/cloud-talk/multi_level_ivr.png",
+            "wowDelay": ".2s"
+          },
+          {
+            "id": 8,
+            "title": "CRM & Business App Integrations",
+            "description": "Seamlessly connect with CRM tools and third-party applications.",
+            "image": "/assets/images/icon/cloud-talk/click_to_call.png",
+            "wowDelay": ".4s"
+          },
+          {
+            "id": 9,
+            "title": "Real-Time Call Monitoring",
+            "description": "Supervise live calls, whisper to agents, and ensure quality control.",
+            "image": "/assets/images/icon/cloud-talk/voice_mail.png",
+            "wowDelay": ".6s"
+          },
+          {
+            "id": 10,
+            "title": "Multi-Device Support",
+            "description": "Stay connected across desktops, mobile devices, and tablets.",
+            "image": "/assets/images/icon/cloud-talk/multi_language_message.png",
+            "wowDelay": ".2s"
+          },
+          {
+            "id": 11,
+            "title": "Video & Audio Conferencing",
+            "description": "Conduct secure, high-quality virtual meetings with ease.e",
+            "image": "/assets/images/icon/cloud-talk/real_time_analytics.png",
+            "wowDelay": ".4s"
+          },
+          {
+            "id": 12,
+            "title": "Enterprise-Grade Security",
+            "description": "Ensure end-to-end encryption and compliance with industry standards.",
+            "image": "/assets/images/icon/cloud-talk/customized_reports.png",
+            "wowDelay": ".6s"
+          }
+        ]
+      },
+      "orbittwo": {
+        "titleone": "What is ",
+        "titletwo": "Orbit Connect",
+        "subtitle": "Seamless Communication. Smarter Collaboration. Unlimited Possibilities.",
+        "description": "Orbit Connect is a next-generation cloud communication platform designed to revolutionize business connectivity. Whether for internal collaboration or customer engagement, Orbit Connect ensures seamless, efficient, and intelligent communication—anytime, anywhere. Built for businesses of all sizes, it enhances productivity, automates workflows, and optimizes customer interactions with its smart, cloud-based infrastructure. Say goodbye to communication barriers and experience a new era of connectivity with Orbit Connect.",
+        "srcimg": "/assets/images/talk.webp"
+      },
+      "orbitthree": {
+        "titleone": "Orbit Connect", 
+        "titletwo": "Benefits",
+        "subtitle": "Empower Your Business with Smart & Scalable Communication",
+        "benefits": [
+          {
+            "text": "Enhanced customer engagement and satisfaction.",
+            "wowDelay": "0.5s"
+          },
+          {
+            "text": "Seamless call routing for efficient communication.",
+            "wowDelay": "0.6s"
+          },
+          {
+            "text": "Cost-effective and scalable cloud-based solution.",
+            "wowDelay": "0.7s"
+          },
+          {
+            "text": "24/7 business continuity and accessibility.",
+            "wowDelay": "0.8s"
+          },
+          {
+            "text": "Intelligent call management and automation.",
+            "wowDelay": "0.9s"
+          },
+          {
+            "text": "Advanced analytics and real-time insights.",
+            "wowDelay": "1.0s"
+          },
+          {
+            "text": "Multi-device connectivity for flexible operations.",
+            "wowDelay": "1.1s"
+          },
+          {
+            "text": "Secure and encrypted communication platform.",
+            "wowDelay": "1.2s"
+          },
+          {
+            "text": "Seamless integration with business tools.",
+            "wowDelay": "1.3s"
+          },
+          {
+            "text": "Boost brand credibility with reliable communication.",
+            "wowDelay": "1.4s"
+          }
+        ]
+      },
+      "orbitfour": {
+        "titleone": "Orbit Connect ",
+        "titletwo": "Price & Plans",
+        "subtitle": "We offer a range of plans for Ultimate flexibility",
+        "monthly": [
+          {
+            "label": "Starter Plan",
+            "price": "₹ 499/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "200 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "0"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": ".5s"
+          },
+          {
+            "label": "Basic Plan",
+            "price": "₹ 799/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "350 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "700"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": "1s"
+          },
+          {
+            "label": "Advanced Plan",
+            "price": "₹ 999/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "500 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "1000"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": "1.5s"
+          },
+          {
+            "label": "Premiumn Plan",
+            "price": "₹ 1299/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "725 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "1450"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": "2s"
+          }
+        ],
+        "yearly": [
+          {
+            "label": "Starter Plan",
+            "price": "₹ 450/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "200 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "0"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": ".5s"
+          },
+          {
+            "label": "Basic Plan",
+            "price": "₹ 699/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "350 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "700"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": "1s"
+          },
+          {
+            "label": "Advanced Plan",
+            "price": "₹ 899/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "500 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "1000"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": "1.5s"
+          },
+          {
+            "label": "Premiumn Plan",
+            "price": "₹ 1199/",
+            "features": [
+              {
+                "label": "Free Calls",
+                "value": "725 Min."
+              },
+              {
+                "label": "Free SMS",
+                "value": "1450"
+              },
+              {
+                "label": "Cloud Phone",
+                "value": "0"
+              },
+              "Advance Forwarding",
+              "Multi-level IVR",
+              "Unlimited Users",
+              "Rest API",
+              "99% Up-Time"
+            ],
+            "duration": "2s"
+          }
+        ],
+        "accordionSections": [
+          {
+            "title": "Reducing Communication Costs",
+            "content": [
+              {
+                "label": "Free Calls",
+                "values": ["200 Min", "350 Min", "500 Min", "725 Min"],
+                "description": "Number of projects you can create"
+              },
+              {
+                "label": "Free SMS",
+                "values": ["0", "700", "1000", "1450"],
+                "description": "Amount of storage provided"
+              },
+              {
+                "label": "MMS",
+                "values": ["", "", "", ""],
+                "icon": ["yes", "yes", "yes", "yes"],
+                "description": "Amount of storage provided"
+              },
+              {
+                "label": "Forward-To-device",
+                "values": ["", "", "", ""],
+                "icon": ["no", "yes", "no", "yes"],
+                "description": ""
+              }
+            ]
+          },
+          {
+            "title": "Increasing Agent Productivity",
+            "content": [
+              {
+                "label": "Blog Submission",
+                "values": ["Yes", "Yes", "Yes", "Yes"],
+                "description": ""
+              }
+            ]
+          },
+          {
+            "title": "Automating Workflows",
+            "content": [
+              {
+                "label": "Logo Optimization",
+                "values": ["Yes", "Yes", "Yes"],
+                "description": ""
+              }
+            ]
+          },
+          {
+            "title": "Tracking Team Performance",
+            "content": [
+              {
+                "label": "Logo Optimization",
+                "values": ["Yes", "Yes", "Yes"],
+                "description": ""
+              }
+            ]
+          }
+        ]
+      },
+      "secBanner": {
+        "titlePart1": "How Orbit ",
+        "titlePart2": "Connect Works?",
+        "subtitle": "No matter how you use, it’s always best for your business",
+        "image": "/assets/images/works/work-one.svg"
+      }
+    },
+  "orbitserve": {
+    "orbitone": {
+      "titleone": "Orbit Serve",
+      "titletwo": "Features",
+      "subtitle": "Innovative Features for Smarter Business Operations",
+      "features": [
+        {
+          "id": 1,
+          "title": "Cloud-Based Missed Call Service",
+          "description": "Capture customer interest through a seamless, cost-free missed call solution.",
+          "image": "/assets/images/icon/cloud-ring/connectibility.png",
+          "wowDelay": ".2s"
+        },
+        {
+          "id": 2,
+          "title": "Automated Feedback & Surveys",
+          "description": "Get instant customer insights with automated responses and survey systems.",
+          "image": "/assets/images/icon/cloud-ring/get_votes.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 3,
+          "title": "Smart Call Routing",
+          "description": "Automatically direct calls to the right team based on time, location, or business priority.",
+          "image": "/assets/images/icon/cloud-ring/custom_greeting.png",
+          "wowDelay": ".6s"
+        },
+        {
+          "id": 4,
+          "title": "Multi-Channel Communication",
+          "description": "Engage customers via voice, SMS, or email for a more interactive experience.",
+          "image": "/assets/images/icon/cloud-ring/get_feedback.png",
+          "wowDelay": ".2s"
+        },
+        {
+          "id": 5,
+          "title": "Customizable Notifications & Alerts",
+          "description": "Keep users informed with personalized messages, alerts, and auto-reply SMS.",
+          "image": "/assets/images/icon/cloud-ring/custom_sms_notification.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 6,
+          "title": "Lead Generation & Management",
+          "description": "Convert missed calls into business opportunities with real-time tracking and reporting.",
+          "image": "/assets/images/icon/cloud-ring/custom_sms_notification.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 7,
+          "title": "Seamless Integration",
+          "description": "Easily connect Orbit Serve with CRM, ERP, and other third-party applications for a unified workflow.",
+          "image": "/assets/images/icon/cloud-ring/custom_sms_notification.png",
+          "wowDelay": ".4s"
+        }
+      ]
+    },
+    "orbittwo": {
+      "titleone": "What is ",
+      "titletwo": "Orbit Serve?",
+      "subtitle": "Empower Your Business with Smarter Cloud Solutions",
+      "description": "Orbit Serve is an advanced cloud-based service platform designed to enhance business operations, streamline communication, and optimize customer interactions. It provides businesses with intelligent solutions for missed call alerts, automated workflows, feedback collection, and lead generation. Orbit Serve ensures a seamless, scalable, and cost-effective approach to managing customer engagement while enabling businesses to adapt to dynamic market demands.",
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "orbitthree": {
+      "titleone": "Orbit Serve",
+      "titletwo": "Benefits",
+      "subtitle": "It’s Worth Investing in Future-Ready Business Communication",
+      "benefits": [
+        {
+          "text": "Stay responsive and connected without additional costs.",
+          "wowDelay": "0.5s"
+        },
+        {
+          "text": "Automate workflows and eliminate manual efforts.",
+          "wowDelay": "0.6s"
+        },
+        {
+          "text": " Capture and nurture potential leads effortlessly.",
+          "wowDelay": "0.7s"
+        },
+        {
+          "text": "Access real-time reports and analytics for better decision-making.",
+          "wowDelay": "0.8s"
+        },
+        {
+          "text": "Flexible, cloud-based architecture for growing businesses.",
+          "wowDelay": "0.9s"
+        },
+        {
+          "text": "Delivers personalized, automated interactions.",
+          "wowDelay": "1s"
+        },
+        {
+          "text": "Suitable for e-commerce, healthcare, finance, and more.",
+          "wowDelay": "1.1s"
+        }
+      ]
+    },
+    "orbitfour": {
+      "titleone": "Orbit Serve - ",
+      "titletwo": "Price & Plans",
+      "subtitle": "We offer a range of plans for Ultimate flexibility ",
+      "monthly": [
+        {
+          "label": "Starter Plan",
+          "price": "₹ 199/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "2000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "0"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": ".5s"
+        },
+        {
+          "label": "Basic Plan",
+          "price": "₹ 399/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "4000."
+            },
+            {
+              "label": "Free SMS",
+              "value": "1000"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1s"
+        },
+        {
+          "label": "Advanced Plan",
+          "price": "₹ 599/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "6000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "3000"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1.5s"
+        },
+        {
+          "label": "Premiumn Plan",
+          "price": "₹ 799/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "8000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "4000"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "2s"
+        }
+      ],
+      "yearly": [
+        {
+          "label": "Starter Plan",
+          "price": "₹ 150/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "2000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "0"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": ".5s"
+        },
+        {
+          "label": "Basic Plan",
+          "price": "₹ 350/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "4000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "1000"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1s"
+        },
+        {
+          "label": "Advanced Plan",
+          "price": "₹ 550/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "6000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "3000"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1.5s"
+        },
+        {
+          "label": "Premiumn Plan",
+          "price": "₹ 750/",
+          "features": [
+            {
+              "label": "Free Incoming",
+              "value": "8000"
+            },
+            {
+              "label": "Free SMS",
+              "value": "4000"
+            },
+            {
+              "label": "Cloud Phone",
+              "value": "0"
+            },
+            "Custom Greeting",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "2s"
+        }
+      ],
+      "accordionSections": [
+        {
+          "title": "Reducing Communication Costs",
+          "content": [
+            {
+              "label": "Free Calls",
+              "values": ["200 Min", "350 Min", "500 Min", "725 Min"],
+              "description": "Number of projects you can create"
+            },
+            {
+              "label": "Free SMS",
+              "values": ["0", "700", "1000", "1450"],
+              "description": "Amount of storage provided"
+            },
+            {
+              "label": "MMS",
+              "values": ["", "", "", ""],
+              "icon": ["yes", "yes", "yes", "yes"],
+              "description": "Amount of storage provided"
+            },
+            {
+              "label": "Forward-To-device",
+              "values": ["", "", "", ""],
+              "icon": ["no", "yes", "no", "yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Increasing Agent Productivity",
+          "content": [
+            {
+              "label": "Blog Submission",
+              "values": ["Yes", "Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Automating Workflows",
+          "content": [
+            {
+              "label": "Logo Optimization",
+              "values": ["Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Tracking Team Performance",
+          "content": [
+            {
+              "label": "Logo Optimization",
+              "values": ["Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        }
+      ]
+    },
+    "secBanner": {
+      "titlePart1": "How Orbit ",
+      "titlePart2": "Serve Works?",
+      "subtitle": "No matter how you use, it’s always best for your business",
+      "image": "/assets/images/works/ring.png"
+    }
+  },
+  "orbitflow": {
+    "orbitone": {
+      "titleone": "Cloud Conference",
+      "titletwo": "Features",
+      "subtitle": "Smart business require smarter attributes",
+      "features": [
+        {
+          "id": 1,
+          "title": "Fixed Conferencing",
+          "description": "Can arrange scheduled cloud conference meetings, fixed for every month or date.",
+          "image": "/assets/images/icon/cloud-conference/fixed_conferencing.png",
+          "wowDelay": ".2s"
+        },
+        {
+          "id": 2,
+          "title": "Urgent Conferencing",
+          "description": "Businesses can get the flexibility of  urgent meeting conferences which scheduled suddenly.",
+          "image": "/assets/images/icon/cloud-conference/urgent_conferencing.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 3,
+          "title": "Privacy and Security",
+          "description": "Caller needs to dial-in using unique conference PIN codes,for secure cloud meetings.",
+          "image": "/assets/images/icon/cloud-conference/privacy_and_security.png",
+          "wowDelay": ".6s"
+        },
+        {
+          "id": 4,
+          "title": "Geographical Coverage",
+          "description": "Can Connect users across border to facilitate teamwork and nurturing relationships.",
+          "image": "/assets/images/icon/cloud-conference/geographical_coverage.png",
+          "wowDelay": ".2s"
+        }
+      ]
+    },
+    "orbittwo": {
+      "titleone": "What is",
+      "titletwo": "Cloud Conference?",
+      "subtitle": "Bring Next Generation Cloud-Based Conference Room",
+      "description": "Seamlessly integrated with advanced collaboration tools is the first step in delivering true end-to-end collaboration between individuals and teams.Using cloud conferencing, companies can connect with multiple employees with a single call. It can host meetings over the cloud conference anytime and be reachable 365 days and 24 hours a day. On-demand, self-service teleconferencing service made easy for numbers of participants. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, tempora dolorem sint quas eligendi sapiente autem ad molestias similique repudiandae incidunt et illum ducimus.",
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "orbitthree": {
+      "titleone": "Cloud Conference",
+      "titletwo": "Benefits",
+      "subtitle": "It’s worth investing to engage the world with scale",
+      "benefits": [
+        {
+          "text": "Easy Audio Conferencing for both small Meetings and Strategic Events needs.",
+          "wowDelay": "0.5s"
+        },
+        {
+          "text": "Exchange Thoughts, Ideas and Actions using Hybrid Conferencing.",
+          "wowDelay": "0.6s"
+        },
+        {
+          "text": "Effectively improve productivity of the business.",
+          "wowDelay": "0.7s"
+        },
+        {
+          "text": "Instantly Organise and Manage Conference Calls With Crystal Clear Audio.",
+          "wowDelay": "0.8s"
+        },
+        {
+          "text": "Basically ideal for pre-planned scheduled meetings & regular conferences.",
+          "wowDelay": "0.9s"
+        },
+        {
+          "text": "Seamlessly integrated and delivering maximum flexibility.",
+          "wowDelay": "1s"
+        }
+      ]
+    },
+    "orbitfour": {
+      "titleone": "Cloud Conference -",
+      "titletwo": " Price & Plans",
+      "subtitle": "We offer a range of plans for Ultimate flexibility",
+      "monthly": [
+        {
+          "label": "Starter Plan",
+          "price": "₹ 199/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1.5"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹0.25"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "3"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": ".5s"
+        },
+        {
+          "label": "Basic Plan",
+          "price": "₹ 299/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1.4"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.22"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "5"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1s"
+        },
+        {
+          "label": "Advanced Plan",
+          "price": "₹ 399/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1.2"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.20"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "8"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1.5s"
+        },
+        {
+          "label": "Premiumn Plan",
+          "price": "₹ 499/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.15"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "12"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "2s"
+        }
+      ],
+      "yearly": [
+        {
+          "label": "Starter Plan",
+          "price": "₹ 150/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1.5"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.25"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "3"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": ".5s"
+        },
+        {
+          "label": "Basic Plan",
+          "price": "₹ 250/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1.4"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.22"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "5"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1s"
+        },
+        {
+          "label": "Advanced Plan",
+          "price": "₹ 350/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1.2"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.20"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "8"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1.5s"
+        },
+        {
+          "label": "Premiumn Plan",
+          "price": "₹ 450/",
+          "features": [
+            {
+              "label": "Rate/Pulse",
+              "value": "₹ 1"
+            },
+            {
+              "label": "SMS Rate",
+              "value": "₹ 0.15"
+            },
+            {
+              "label": "Max Connect Users",
+              "value": "12"
+            },
+            "Schedule Conference",
+            "Reminder Notification",
+            "Secure Conference",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "2s"
+        }
+      ],
+      "accordionSections": [
+        {
+          "title": "Reducing Communication Costs",
+          "content": [
+            {
+              "label": "Free Calls",
+              "values": ["200 Min", "350 Min", "500 Min", "725 Min"],
+              "description": "Number of projects you can create"
+            },
+            {
+              "label": "Free SMS",
+              "values": ["0", "700", "1000", "1450"],
+              "description": "Amount of storage provided"
+            },
+            {
+              "label": "MMS",
+              "values": ["", "", "", ""],
+              "icon": ["yes", "yes", "yes", "yes"],
+              "description": "Amount of storage provided"
+            },
+            {
+              "label": "Forward-To-device",
+              "values": ["", "", "", ""],
+              "icon": ["no", "yes", "no", "yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Increasing Agent Productivity",
+          "content": [
+            {
+              "label": "Blog Submission",
+              "values": ["Yes", "Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Automating Workflows",
+          "content": [
+            {
+              "label": "Logo Optimization",
+              "values": ["Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Tracking Team Performance",
+          "content": [
+            {
+              "label": "Logo Optimization",
+              "values": ["Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        }
+      ]
+    },
+    "secBanner": {
+      "titlePart1": "How Dialorbit",
+      "titlePart2": "Conference Works?",
+      "subtitle": "No matter how you use, it’s always best for your business",
+      "image": "/assets/images/works/conference.png"
+    }
+  },
+  "orbitinsight": {
+    "orbitone": {
+      "titleone": "Orbit Insight",
+      "titletwo": "Features",
+      "subtitle": "Smarter Analytics for Smarter Business Decisions",
+      "features": [
+        {
+          "id": 1,
+          "title": "Real-Time Data Monitoring",
+          "description": "Access and analyze live data to make informed decisions instantly.",
+          "image": "/assets/images/icon/two-way/flexi_expiry_time.png",
+          "wowDelay": ".2s"
+        },
+        {
+          "id": 2,
+          "title": "Interactive Dashboards",
+          "description": "Create customized, visually engaging dashboards to track business performance.",
+          "image": "/assets/images/icon/two-way/two-way-verfication.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 3,
+          "title": "AI-Powered Predictive Analytics",
+          "description": "Leverage machine learning and AI to forecast trends and optimize strategies.",
+          "image": "/assets/images/icon/two-way/inbound_outbound_flexibility.png",
+          "wowDelay": ".6s"
+        },
+        {
+          "id": 4,
+          "title": "Multi-Source Data Integration",
+          "description": "Seamlessly connect with databases, cloud services, ERP, and CRM for unified insights.",
+          "image": "/assets/images/icon/two-way/customizable_template.png",
+          "wowDelay": ".2s"
+        },
+        {
+          "id": 5,
+          "title": "Automated Reports & Alerts",
+          "description": "Receive scheduled reports and real-time alerts for critical business updates.",
+          "image": "/assets/images/icon/two-way/real_time_reports.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 6,
+          "title": "Advanced Data Filtering & Drill-Down",
+          "description": "Analyze specific data points with dynamic filters and drill-down options.",
+          "image": "/assets/images/icon/two-way/real_time_reports.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 7,
+          "title": "Role-Based Access & Permissions",
+          "description": "Control access to insights with custom user roles and data security measures.",
+          "image": "/assets/images/icon/two-way/real_time_reports.png",
+          "wowDelay": ".4s"
+        },
+        {
+          "id": 8,
+          "title": "Mobile-Optimized Analytics",
+          "description": "Access dashboards and reports anytime, anywhere from any device.",
+          "image": "/assets/images/icon/two-way/real_time_reports.png",
+          "wowDelay": ".4s"
+        }
+      ]
+    },
+    "orbittwo": {
+      "titleone": "What is",
+      "titletwo": "Orbit Insight?",
+      "subtitle": "Transform Data into Actionable Intelligence",
+      "description": "Orbit Insight is an advanced business intelligence and analytics platform that helps organizations collect, analyze, and visualize data for smarter decision-making. Designed to convert raw data into real-time insights, Orbit Insight enables businesses to identify trends, optimize performance, and drive growth with precision. By integrating with various data sources, it provides a centralized view of key metrics to enhance strategic planning and operational efficiency.",
+      "srcimg": "/assets/images/talk.webp"
+    },
+    "orbitthree": {
+      "titleone": "Orbit Insight",
+      "titletwo": "Benefits",
+      "subtitle": "Empowering Businesses with Data-Driven Strategies",
+      "benefits": [
+        {
+          "text": "Make faster, data-backed decisions with real-time analytics.",
+          "wowDelay": "0.5s"
+        },
+        {
+          "text": "Identify bottlenecks and inefficiencies to optimize performance.",
+          "wowDelay": "0.6s"
+        },
+        {
+          "text": "Use data insights to maximize profitability and reduce costs.",
+          "wowDelay": "0.7s"
+        },
+        {
+          "text": "Stay ahead with trend analysis and forecasting.",
+          "wowDelay": "0.8s"
+        },
+        {
+          "text": "Unify multiple data sources for a comprehensive business overview.",
+          "wowDelay": "0.9s"
+        },
+        {
+          "text": "Understand customer behavior and improve personalized experiences",
+          "wowDelay": "1.0s"
+        },
+        {
+          "text": "A flexible and customizable analytics solution for growing enterprises.",
+          "wowDelay": "1.1s"
+        }
+      ]
+    },
+    "orbitfour": {
+      "titleone": "Orbit Insight -",
+      "titletwo": " Price & Plans",
+      "subtitle": "We offer a range of plans for Ultimate flexibility",
+      "monthly": [
+        {
+          "label": "Starter Plan",
+          "price": "₹ 199/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1.5"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.25"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": ".5s"
+        },
+        {
+          "label": "Basic Plan",
+          "price": "₹ 299/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1.4"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.22"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1s"
+        },
+        {
+          "label": "Advanced Plan",
+          "price": "₹ 399/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1.2"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.20"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1.5s"
+        },
+        {
+          "label": "Premiumn Plan",
+          "price": "₹ 499/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.15"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "2s"
+        }
+      ],
+      "yearly": [
+        {
+          "label": "Starter Plan",
+          "price": "₹ 150/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1.5"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.25"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": ".5s"
+        },
+        {
+          "label": "Basic Plan",
+          "price": "₹ 250/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1.4"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.22"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1s"
+        },
+        {
+          "label": "Advanced Plan",
+          "price": "₹ 350/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1.2"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.20"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "1.5s"
+        },
+        {
+          "label": "Premiumn Plan",
+          "price": "₹ 450/",
+          "features": [
+            {
+              "label": "Voice OTP",
+              "value": "₹ 1"
+            },
+            {
+              "label": "SMS OTP",
+              "value": "₹ 0.15"
+            },
+
+            "Custom Expiry Time",
+            "Inbound/Outbound OTP",
+            "Custom Voice Template",
+            "Custom SMS Template",
+            "Rest API",
+            "99% Up-Time"
+          ],
+          "duration": "2s"
+        }
+      ],
+      "accordionSections": [
+        {
+          "title": "Reducing Communication Costs",
+          "content": [
+            {
+              "label": "Free Calls",
+              "values": ["200 Min", "350 Min", "500 Min", "725 Min"],
+              "description": "Number of projects you can create"
+            },
+            {
+              "label": "Free SMS",
+              "values": ["0", "700", "1000", "1450"],
+              "description": "Amount of storage provided"
+            },
+            {
+              "label": "MMS",
+              "values": ["", "", "", ""],
+              "icon": ["yes", "yes", "yes", "yes"],
+              "description": "Amount of storage provided"
+            },
+            {
+              "label": "Forward-To-device",
+              "values": ["", "", "", ""],
+              "icon": ["no", "yes", "no", "yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Increasing Agent Productivity",
+          "content": [
+            {
+              "label": "Blog Submission",
+              "values": ["Yes", "Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Automating Workflows",
+          "content": [
+            {
+              "label": "Logo Optimization",
+              "values": ["Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        },
+        {
+          "title": "Tracking Team Performance",
+          "content": [
+            {
+              "label": "Logo Optimization",
+              "values": ["Yes", "Yes", "Yes"],
+              "description": ""
+            }
+          ]
+        }
+      ]
+    },
+    "secBanner": {
+      "titlePart1": "How Orbit ",
+      "titlePart2": "Insight Works?",
+      "subtitle": "No matter how you use, it’s always best for your business",
+      "image": "/assets/images/works/two-way.png"
+    }
+  }
+}

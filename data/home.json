@@ -1,0 +1,215 @@
+{
+  "buy": {
+    "steps": [
+      { "title": "Step:1 Browse Products" },
+      { "title": "Step:2 Choose Plan" },
+      { "title": "Step:3 Select Addon" },
+      { "title": "Step:4 Login/Register" },
+      { "title": "Step:5 Review Order" },
+      { "title": "Step:6 Payment Generation" }
+    ],
+    "counters": [
+      { "value": 50, "label": "Browse Products" },
+      { "value": 100, "label": "Customers", "suffix": "k" },
+      { "value": 35, "label": "Instances Deployed", "suffix": "m" },
+      { "value": 15, "label": "Support answers per month", "suffix": "m" }
+    ]
+  },
+  "service": {
+    "tabs": [
+      {
+        "id": "tabs-042",
+        "title": "Dashboard",
+        "description": "Simplify your deployment process with our intuitive tool. Launch applications swiftly, manage updates effortlessly, and scale operations with a single click.",
+        "inactiveImgSrc": "/assets/images/icon/services/oneclick.png",
+        "activeImgSrc": "/assets/images/tab/dashboard.png"
+      },
+      {
+        "id": "tabs-142",
+        "title": "Call Logs",
+        "description": "Elevate your applications with our robust API. Seamlessly integrate features, access real-time data, and enhance performance with top-notch reliability and scalability.",
+        "inactiveImgSrc": "/assets/images/icon/services/api.png",
+        "activeImgSrc": "/assets/images/tab/call-logs.png"
+      },
+      {
+        "id": "tabs-242",
+        "title": "Manage User",
+        "description": "Simplify your IVR operations with intuitive controls. Easily configure, monitor, and optimize your system for streamlined customer interactions and enhanced efficiency.",
+        "inactiveImgSrc": "/assets/images/icon/services/easy.png",
+        "activeImgSrc": "/assets/images/tab/user.png"
+      },
+      {
+        "id": "tabs-342",
+        "title": "Call Group",
+        "description": "Streamline support with our efficient IVR system. Provide quick solutions, manage requests, and enhance customer satisfaction with seamless, automated assistance.",
+        "inactiveImgSrc": "/assets/images/icon/services/helpdesk.png",
+        "activeImgSrc": "/assets/images/tab/call-group.png"
+      },
+      {
+        "id": "tabs-343",
+        "title": "Support Center",
+        "description": "Streamline support with our efficient IVR system. Provide quick solutions, manage requests, and enhance customer satisfaction with seamless, automated assistance.",
+        "inactiveImgSrc": "/assets/images/icon/services/helpdesk.png",
+        "activeImgSrc": "/assets/images/tab/support.png"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": 1,
+      "title": "Orbit Connect",
+      "description": "A comprehensive IVR solution that automates customer interactions, enabling fast responses and efficient appointment scheduling. ",
+      "image": "/assets/images/icon/products/1.webp",
+      "btntext": "Read More",
+      "btnlink":"/products/orbit-connect"
+    },
+    {
+      "id": 2,
+      "title": "Orbit Serve",
+      "description": "A customer service automation tool designed to streamline support requests and reduce wait times for quicker issue resolution.",
+      "image": "/assets/images/icon/products/2.webp",
+      "btntext": "Read More",
+      "btnlink":"/products/orbit-serve"
+    },
+    {
+      "id": 3,
+      "title": "Orbit Flow",
+      "description": "An intelligent call routing system that directs customers to the right department or agent for faster and more accurate assistance.",
+      "image": "/assets/images/icon/products/3.webp",
+      "btntext": "Read More",
+      "btnlink":"/products/orbit-flow"
+    },
+    {
+      "id": 4,
+      "title": "Orbit Insight",
+      "description": "A real-time analytics platform that provides valuable insights into customer interactions and call data to optimize business performance.",
+      "image": "/assets/images/icon/products/4.webp",
+      "btntext": "Read More",
+      "btnlink":"/products/orbit-insight"
+    }
+  ],
+  "blog": [
+    {
+      "id": 1,
+      "imgSrc": "/assets/images/blog/01.png",
+      "category": "Cloud Telephony in Business",
+      "date": "February 17, 2024",
+      "title": "Future of cloud telephony in business",
+      "excerpt": "Business is more and more competitive these days and if one business wants to win in this race then it should adopt new flexible advance technologies and must be ready ..."
+    },
+    {
+      "id": 2,
+      "imgSrc": "/assets/images/blog/02.png",
+      "category": "Cloud telephony solutions",
+      "date": "February 17, 2024",
+      "title": "How can cloud telephony solutions help the business",
+      "excerpt": "Since the beginning, telephone became the major medium of communication and today it is the most dominant business channel for daily fast moving business ..."
+    },
+    {
+      "id": 3,
+      "imgSrc": "/assets/images/blog/03.png",
+      "category": "Marketing",
+      "date": "February 17, 2024",
+      "title": "CCPA Compliance Update",
+      "excerpt": "It is a long established fact that a reader will be distracted by the readable."
+    }
+  ],
+  "usecases": [
+    {
+      "title": "Call Forwarding",
+      "description": "Automatically forward incoming calls to the right department or agent, ensuring that customers get the support they need quickly, even if the primary agent is unavailable.",
+      "image": "/assets/images/icon/use-cases/multi-level.png",
+      "wowDuration": "0.5s",
+      "link": "/use-cases/call-forwarding"
+    },
+    {
+      "title": "Cloud IVR",
+      "description": "Leverage a cloud-based IVR system that allows businesses to manage customer interactions efficiently without the need for on-premises hardware, ensuring scalability and flexibility.",
+      "image": "/assets/images/icon/use-cases/call-tracking.png",
+      "wowDuration": ".7s",
+      "link": "/use-cases/cloud-ivr"
+    },
+    {
+      "title": "Two-Factor Authentication",
+      "description": "Enhance security by requiring customers to verify their identity through an additional layer of authentication (e.g., OTP) during sensitive transactions or logins.",
+      "image": "/assets/images/icon/use-cases/automated.png",
+      "wowDuration": ".9s",
+      "link": "/use-cases/two-factor-authentication"
+    },
+    {
+      "title": "Alerts & Notifications",
+      "description": "Keep customers informed in real-time by sending automated alerts for various events, such as account changes, payment reminders, order updates, and emergency notifications.",
+      "image": "/assets/images/icon/use-cases/order-tracking.png",
+      "wowDuration": "1.1s",
+      "link": "/use-cases/alerts-and-notification"
+    },
+    {
+      "title": "SMS Marketing",
+      "description": "Use automated SMS campaigns to engage with customers by sending promotional offers, product updates, and special deals, thus boosting customer retention and sales.",
+      "image": "/assets/images/icon/use-cases/callcenter.png",
+      "wowDuration": "1.3s",
+      "link": "/use-cases/sms-marketing"
+    },
+    {
+      "title": "Voice API",
+      "description": "Integrate voice functionalities into your applications, allowing businesses to trigger automated calls for reminders, surveys, notifications, or customer support seamlessly.",
+      "image": "/assets/images/icon/use-cases/reminder.png",
+      "wowDuration": "1.5s",
+      "link": "/use-cases/voice-api"
+    }
+  ],
+  "whychoose": {
+    "one": [
+      {
+        "imageSrc": "/assets/images/why/1.png",
+        "title": "24/7 Availability",
+        "description": "Provide uninterrupted service with automated responses available to customers anytime, anywhere.",
+        "wowClass": "one"
+      },
+      {
+        "imageSrc": "/assets/images/why/2.png",
+        "title": "Customizable Menus",
+        "description": "Tailor IVR menus to meet your specific business needs, creating a personalized experience for every caller.",
+        "wowClass": "two"
+      },
+      {
+        "imageSrc": "/assets/images/why/3.png",
+        "title": "Scalability",
+        "description": "Effortlessly scale your IVR system as your business grows, handling increasing call volumes without compromising performance.",
+        "wowClass": "three"
+      },
+      {
+        "imageSrc": "/assets/images/why/4.png",
+        "title": "Multilingual Support",
+        "description": "Serve a diverse customer base with multilingual options, making your services accessible to all.",
+        "wowClass": "four"
+      }
+    ],
+    "two": [
+      {
+        "imageSrc": "/assets/images/why/1.png",
+        "title": "Smart Call Routing",
+        "description": "Route calls to the right department or agent instantly, ensuring quicker resolutions and higher customer satisfaction.",
+        "wowClass": "two"
+      },
+      {
+        "imageSrc": "/assets/images/why/2.png",
+        "title": "Enhanced Customer Experience",
+        "description": "Reduce wait times and improve service efficiency, offering a smoother experience for customers.",
+        "wowClass": "one"
+      },
+      {
+        "imageSrc": "/assets/images/why/3.png",
+        "title": "Real-Time Analytics",
+        "description": "Gain valuable insights into customer interactions with real-time data, helping you make informed business decisions.",
+        "wowClass": "four"
+      },
+      {
+        "imageSrc": "/assets/images/why/4.png",
+        "title": "Cost Efficiency",
+        "description": "Lower operational costs by automating routine tasks, freeing up resources to focus on core business activities.",
+        "wowClass": "three"
+      }
+    ]
+  }
+}

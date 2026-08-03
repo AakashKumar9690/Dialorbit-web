@@ -1,0 +1,163 @@
+@import './variable.scss';
+
+.api-docs-header {
+    .header-main {
+        background: $primary;
+    }
+}
+
+.redoc-wrap {
+    .menu-content {
+        padding: 15px;
+        background-color: #0D1E671C;
+        height: inherit !important;
+
+        .cqdCbT {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 0px;
+            border: 0px solid #000000;
+            border-radius: 25px;
+            background-color: $white;
+            padding: 0px 10px;
+
+            svg {
+                position: static;
+            }
+
+            .search-input {
+                margin: 0;
+                border: 0px;
+                padding: 0px;
+                height: 34px;
+                font-weight: 400;
+                color: #555555;
+            }
+        }
+
+        .scrollbar-container {
+            margin-top: 10px;
+
+            ul {
+                padding-bottom: 0px;
+
+                li {
+                    label {
+                        padding: 6px 15px;
+                        background: transparent;
+                        font-size: 14px;
+                        font-weight: 500;
+                        text-transform: capitalize;
+                        display: flex;
+                        align-items: center;
+                        transition: .3s all ease-in-out;
+
+                        &.active,
+                        &:hover {
+                            background-color: $secondary;
+                            color: $white;
+                            border-radius: 4px;
+
+                            svg polygon {
+                                fill: $white;
+                            }
+                        }
+                    }
+
+                    ul {
+                        padding-left: 10px;
+                        margin-top: 5px;
+
+                        li {
+                            label {
+                                font-size: 13px;
+                                transition: .3s all ease-in-out;
+
+                                &.active,
+                                &:hover {
+                                    background-color: $white;
+                                    color: #333333;
+                                    border-radius: 4px;
+                                }
+
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .api-content{
+        background-color: #f2f2f2;
+        .bvhSud{
+            padding: 20px 0px;
+
+            .api-info{
+                h1{
+                    font-weight: 600;
+                    color: $primary;
+                    font-family: Roboto, sans-serif;
+                }
+
+                p{
+                    a{
+                        color: #ea4335;
+                        &:hover{
+                            text-decoration: underline;
+                            cursor: pointer;
+                        }
+                        &.enkzRg{
+                            border-color: #ea4335;
+                            &:hover{
+                                text-decoration: none;
+                                cursor: pointer;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .oECKJ{
+            background-color: #a2b0b7;
+            border-radius: 20px;
+            padding: 40px;
+
+            .ebcgbH{
+                background-color: $secondary;
+                border-radius: 5px;
+            }
+
+            .react-tabs__tab-panel{
+                background: $primary;
+                border-radius: 15px;
+                margin-top: 10px;
+
+                span.eqWzJe{
+                    color: #333333;
+                    font-family: Roboto, sans-serif;
+                    background: $white;
+                    border-radius: 25px;
+                    padding: 1px 10px;
+                    line-height: normal;
+                    font-size: 12px;
+                    font-weight: 500;
+                }
+
+                .esCYIP{
+                    background-color: $secondary;
+                    border-radius: 6px;
+                }
+                .kKXAng{
+                    background-color: $secondary;
+                    border-radius: 6px;
+                }
+            }
+        }
+    }
+
+    .ifLiBE{
+        background-color: $secondary;
+    }
+}

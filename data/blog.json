@@ -1,0 +1,80 @@
+{
+  "blog": [
+    {
+      "image": "/assets/images/blog/01.png",
+      "category": "Marketing",
+      "date": "February 17, 2020",
+      "title": "Official Terraform Provider",
+      "description": "It is a long established fact that a reader will be distracted by the readable.",
+      "link": "/our-blog/blog-details"
+    },
+    {
+      "image": "/assets/images/blog/02.png",
+      "category": "Marketing",
+      "date": "February 17, 2020",
+      "title": "CCPA Compliance Update",
+      "description": "It is a long established fact that a reader will be distracted by the readable.",
+      "link": "/our-blog/blog-details"
+    },
+    {
+      "image": "/assets/images/blog/02.png",
+      "category": "Marketing",
+      "date": "February 17, 2020",
+      "title": "CCPA Compliance Update",
+      "description": "It is a long established fact that a reader will be distracted by the readable.",
+      "link": "/our-blog/blog-details"
+    },
+    {
+      "image": "/assets/images/blog/02.png",
+      "category": "Marketing",
+      "date": "February 17, 2020",
+      "title": "CCPA Compliance Update",
+      "description": "It is a long established fact that a reader will be distracted by the readable.",
+      "link": "/our-blog/blog-details"
+    },
+    {
+      "image": "/assets/images/blog/02.png",
+      "category": "Marketing",
+      "date": "February 17, 2020",
+      "title": "CCPA Compliance Update",
+      "description": "It is a long established fact that a reader will be distracted by the readable.",
+      "link": "/our-blog/blog-details"
+    },
+    {
+      "image": "/assets/images/blog/02.png",
+      "category": "Marketing",
+      "date": "February 17, 2020",
+      "title": "CCPA Compliance Update",
+      "description": "It is a long established fact that a reader will be distracted by the readable.",
+      "link": "/our-blog/blog-details"
+    }
+  ],
+  "blogDetails": {
+    "image": "/assets/images/blog/01.png",
+    "category": "Marketing",
+    "date": "February 17, 2020",
+    "content": [
+      "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using ‘Content here, content here’, making it look like readable English.",
+      "Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for ‘lorem ipsum’ will uncover many web sites still in their infancy. – Someone famous in Source Title",
+      "The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using ‘Content here, content here’, making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for ‘lorem ipsum’ will uncover many web sites still in their infancy."
+    ],
+    "sidebar": {
+      "recentPosts": [
+        "Official Terraform Provider",
+        "CCPA Compliance Update",
+        "Introducing Object Storage!",
+        "Content Marketing",
+        "Life Lack Meaning"
+      ],
+      "recentComments": [
+        {
+          "author": "A Html Commenter",
+          "comment": "Construction industry"
+        }
+      ],
+      "archives": ["February 2020"],
+      "categories": ["Marketing"],
+      "meta": ["Log in", "Entries feed", "Comments feed"]
+    }
+  }
+}

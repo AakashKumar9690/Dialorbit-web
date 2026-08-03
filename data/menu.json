@@ -1,0 +1,80 @@
+{
+  "logoSrc": "/assets/images/logo.svg",
+  "menuItems": [
+    {
+      "title": "Products",
+      "href": "/products",
+      "dropdownItems": [
+        { "title": "Orbit Connect", "href": "/products/orbit-connect" },
+        { "title": "Orbit Serve", "href": "/products/orbit-serve" },
+        { "title": "Orbit Flow", "href": "/products/orbit-flow" },
+        { "title": "Orbit Insight", "href": "/products/orbit-insight" }
+      ]
+    },
+    {
+      "title": "Use Cases",
+      "href": "/use-cases",
+      "dropdownItems": [
+        { "title": "Call Forwarding", "href": "/use-cases/call-forwarding" },
+        { "title": "Cloud IVR", "href": "/use-cases/cloud-ivr" },
+        { "title": "Two-factor Authentication", "href": "/use-cases/two-factor-authentication" },
+        { "title": "Alerts & Notification", "href": "/use-cases/alerts-and-notification" },
+        { "title": "SMS Marketing", "href": "/use-cases/sms-marketing" },
+        { "title": "Voice Api", "href": "/use-cases/voice-api" },
+        { "title": "Virtural Number", "href": "/use-cases/virtural-number" },
+        { "title": "SMS API", "href": "/use-cases/sms-api" },
+        { "title": "Call To Call", "href": "/use-cases/call-to-call" },
+        { "title": "Missed Call Service", "href": "/use-cases/missed-call-service" },
+        { "title": "Auto Dialer", "href": "/use-cases/auto-dialer" }
+      ]
+    },
+    {
+      "title": "Industries",
+      "href": "/industries",
+      "dropdownItems": [
+        { "title": "Banking, Fintech & Insurance", "href": "/industries/banking-fintech-and-insurance" },
+        { "title": "Advertising & Marketing", "href": "/industries/advertising-and-marketing" },
+        { "title": "Retail & E-Commerce", "href": "/industries/retail-and-e-commerce" },
+        { "title": "Education", "href": "/industries/education" },
+        { "title": "It & BPO", "href": "/industries/it-and-bpo" },
+        { "title": "NGO's", "href": "/industries/ngos" },
+        { "title": "Food & Hospitality", "href": "/industries/food-and-hospitality" },
+        { "title": "HealthCare", "href": "/industries/healthcare" },
+        { "title": "Real Estate", "href": "/industries/realestate"},
+        { "title": "Global Business", "href": "/industries/global-business" },
+        { "title": "Travel & Tourism", "href": "/industries/travel-and-tourism" },
+        { "title": "Logistics & Manufacturing", "href": "/industries/logistics-and-manufacturing" },
+        { "title": "Recruitment", "href": "/industries/recruitment" },
+        { "title": "Election Campaign", "href": "/industries/election-campaign" }
+      ]
+    },
+    {
+      "title": "Resources",
+      "href": "/resources",
+      "dropdownItems": [
+        { "title": "Developer", "href": "/developer" },
+        { "title": "Our Blog", "href": "/our-blog" },
+        { "title": "Api Reference", "href": "/api-reference" },
+        { "title": "Get help ", "href": "/help" }
+      ]
+    },
+    {
+      "title": "Company",
+      "href": "",
+      "dropdownItems": [
+        { "title": "About Us", "href": "/about" },
+        { "title": "Contact", "href": "/contact" }
+      ]
+    }
+  ],
+  "subMainItems": [
+    {
+      "title": "Login",
+      "className": "login iq-button iq-btn-outline"
+    },
+    {
+      "title": "Free Trial",
+      "className": "signup iq-button default"
+    }
+  ]
+}

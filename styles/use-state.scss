@@ -1,0 +1,27 @@
+@import './variable.scss';
+
+.result-section {
+    padding: 4rem 0px;
+
+    .container {
+
+        .box {
+
+            .custom-heading {
+                padding: 0px;
+            }
+        }
+
+        .content {
+            background-color: $success;
+            border-radius: 10px;
+            padding: 20px;
+
+            p {
+                margin-bottom: 0px;
+                color: $white;
+                text-align: center;
+            }
+        }
+    }
+}

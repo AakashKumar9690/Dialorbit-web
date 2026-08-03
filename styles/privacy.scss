@@ -1,0 +1,79 @@
+@import './variable.scss';
+
+
+.privacy-breadcrumb {
+    height: auto;
+
+    .layer {
+        background: linear-gradient(to right, rgba(13, 30, 103, 0.87) 0%, rgba(13, 30, 103, 0.87) 100%);
+        background-size: auto 100%;
+        background-blend-mode: screen;
+        padding-bottom: 0px;
+
+        .second {
+            min-height: 0px;
+
+            .content {
+                padding-top: 0px;
+                h2 {
+                    font-size: 40px;
+                }
+            }
+        }
+    }
+}
+
+.privacy-section{
+    .content{
+        h1{
+            font-size: 40px;
+            font-weight: 500;
+            font-family: 'Oswald';
+            margin-bottom: 5px;
+            text-transform: capitalize;
+        }
+        p{
+            margin-bottom: 10px;
+
+            span{
+                font-weight: 600;
+            }
+        }
+
+        h2{
+            font-size: 30px;
+            font-weight: 500;
+            font-family: 'Oswald';
+            margin-bottom: 5px;
+            text-transform: capitalize;
+        }
+        h3{
+            font-size: 24px;
+            font-weight: 500;
+            font-family: 'Oswald';
+            margin-bottom: 5px;
+            text-transform: capitalize;
+        }
+
+        h4{
+            font-size: 20px;
+            font-weight: 500;
+            font-family: 'Oswald';
+            margin-bottom: 5px;
+            text-transform: capitalize;
+        }
+
+        ul{
+            li{
+                list-style: disc;
+                font-size: 15px;
+                font-weight: 400;
+                padding: 5px 0px;
+
+                span{
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+}

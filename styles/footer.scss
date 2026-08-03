@@ -1,0 +1,352 @@
+@import './variable.scss';
+
+/*--------------------------------------------------------------
+ Footer
+--------------------------------------------------------------*/
+footer {
+  background: #273777;
+  background-size: cover;
+  display: block;
+  width: 100%;
+  float: left;
+  position: relative;
+  clear: both;
+  margin-top: 0;
+}
+
+footer .copyright-footer {
+  color: $white;
+  font-size: 13px;
+  background-color: $primary;
+  font-weight: 400;
+  letter-spacing: .6px;
+}
+
+footer .copyright-footer a {
+  color: $white;
+}
+
+footer .copyright-footer a:hover {
+  color: $secondary;
+}
+
+footer .footer-top {
+  padding-top: 60px;
+}
+
+/*footer top bar*/
+footer .footer-titlebox {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+footer .footer-topbar {
+  position: relative;
+  z-index: 1;
+  padding: 40px 0;
+  background: $white;
+}
+
+footer .footer-topbar .footer-title {
+  color: $white;
+}
+
+footer .footer-topbar p {
+  margin-bottom: 0;
+}
+
+footer .footer-topbar .widget,
+footer .footer-topbar .widget:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer 1 */
+footer .footer1 {
+  padding: 0;
+}
+
+
+footer .footer-top,
+footer .footer-top .widget ul.menu li a,
+footer .calendar_wrap caption {
+  color: $white;
+}
+
+footer .footer-top .widget ul.menu {
+  padding: 0;
+  margin: 0;
+}
+
+footer .footer-top .widget ul.menu.iq-contact {
+  padding-left: 0px;
+}
+
+footer .footer-top .widget ul.menu li {
+  list-style-type: none;
+  display: inline-block;
+  width: 100%;
+}
+
+footer .footer-top .widget ul.menu li a {
+  position: relative;
+  padding: 4px  0px;
+  font-size: 13px;
+  display: block;
+
+  svg{
+    color: $white;
+    margin-right: 10px;
+  }
+}
+
+// footer .footer-top .widget ul.menu li a:before {
+//   position: absolute;
+//   margin-right: 10px;
+//   content: "\f111";
+//   color: $secondary;
+//   top: 50%;
+//   margin-top: -6px;
+//   font-size: 6px;
+//   left: 0;
+//   font-family: FontAwesome;
+//   line-height: 2;
+//   transition: all 0.5s ease-in-out;
+//   -moz-transition: all 0.5s ease-in-out;
+//   -ms-transition: all 0.5s ease-in-out;
+//   -o-transition: all 0.5s ease-in-out;
+//   -webkit-transition: all 0.5s ease-in-out;
+// }
+
+footer .footer-top .widget ul.menu li a:hover {
+  color: $secondary;
+  text-decoration: none;
+}
+
+footer .footer-top .widget .textwidget img {
+  width: 180px;
+}
+
+footer .footer-logo img {
+  margin-bottom: 30px;
+}
+
+footer .footer-top .textwidget p {
+  margin-bottom: 0;
+}
+
+footer .mc4wp-form-fields {
+  float: left;
+  width: 100%;
+}
+
+footer .footer-top .mc4wp-form button {
+  font-size: 0;
+  position: absolute;
+  right: 0;
+  top: 15px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+footer .footer-top .mc4wp-form button svg {
+  font-size: 20px;
+  color: $white;
+}
+
+footer .footer-top .mc4wp-form p {
+  margin-bottom: 0;
+}
+
+footer .social-icone{
+  margin-top: 30px;
+}
+
+footer .social-icone ul.social-links {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ padding-left: 0;
+
+ li{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  list-style: none;
+  
+}
+}
+
+footer .social-icone ul.social-links li a {
+  color: $white;
+  width: 100%;
+  height: 100%;
+  border: 2px solid $white;
+  border-radius: 50%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 0px;
+  transition: .5s all ease-in-out;
+
+  &:hover{
+    background-color: $secondary;
+  }
+
+}
+
+
+footer .widget,
+footer .widget:last-child {
+  margin-bottom: 45px;
+}
+
+footer .widget {
+  background: transparent;
+  padding: 0;
+}
+
+footer .widget .footer-title {
+  margin-bottom: 25px;
+  font-size: 16px;
+  color: $white;
+  font-weight: 400;
+  position: relative;
+  display: inline-flex;
+
+  &::after{
+    position: absolute;
+    content: "";
+    width: 45px;
+    height: 2px;
+    border-radius: 25px;
+    background-color: $secondary;
+    left: 0;
+    bottom: -8px;
+  }
+}
+
+
+footer .widget .footer-title a.rsswidget img {
+  vertical-align: unset;
+}
+
+footer .widget .rsswidget {
+  padding-left: 0;
+  font-size: 16px;
+  color: $white;
+  font-weight: 800;
+}
+
+footer .widget .rss-date {
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  display: inline-block;
+  width: 100%;
+  margin: 5px 0;
+}
+
+footer .widget .rsswidget:before {
+  display: none;
+}
+
+footer .widget ul.menu li .sub-menu {
+  padding-left: 10px;
+}
+
+footer .widget #recentcomments li .comment-author-link a {
+  color: $white;
+}
+
+footer .widget #recentcomments li .comment-author-link a:hover {
+  color: $secondary;
+}
+
+.recentcomments a {
+  display: inline !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+footer .widget #recentcomments li a,
+.recentcomments a {
+  color: $secondary;
+}
+
+footer .widget #recentcomments li a:hover {
+  text-decoration: underline;
+}
+
+footer .widget #recentcomments li a:before {
+  display: none;
+}
+
+footer.footer1 .copyright {
+  float: right;
+}
+
+footer.footer1 .widget ul.menu li a {
+  border: none;
+}
+
+footer .widget .iq-contact li a:before {
+  display: none;
+}
+
+footer ul.menu li a,
+footer .menu-footer-menu-container ul.menu li a {
+  padding: 7px 0 7px 15px;
+}
+
+footer .widget .menu li a:before,
+footer .widget .menu-testing-menu-container .menu ul li a::before,
+footer .widget .menu-testing-menu-container .menu li a::before {
+  display: block;
+  top: 21px;
+}
+
+footer .widget .menu-testing-menu-container .menu ul li a,
+footer .widget .menu-testing-menu-container .menu li a {
+  position: relative;
+  padding: 7px 0 7px 15px;
+}
+
+footer .widget .iq-contact li a {
+  padding: 7px 0px;
+}
+
+footer .widget .iq-contact li {
+  position: relative;
+  margin-bottom: 0px;
+  display: inline-block;
+  width: 100%;
+}
+
+footer .widget .iq-contact li a {
+  display: flex;
+  align-items: flex-start;
+}
+
+footer .widget .iq-contact li span {
+  flex: 1;
+}
+
+footer .widget .iq-contact li svg {
+  // margin-right: 15px;
+  text-align: center;
+  color: $white;
+}
+
+footer .widget .iq-contact li p {
+  display: flex;
+  margin-bottom: 0;
+}
+
+footer input,
+footer input[type=email],
+footer input[type=search] {
+  background: $white;
+  color: #59597e;
+}

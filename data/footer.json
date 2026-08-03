@@ -1,0 +1,78 @@
+{
+  "newsletter": {
+    "title": "Subscribe for Newsletter"
+  },
+  "logoSrc": "/assets/images/logo.svg",
+  "description": "It is a long established fact that a reader will be distracted by the readable content.",
+  "social": [
+    { "icon": "fa-facebook", "href": "https://www.facebook.com/DialOrbit" },
+    { "icon": "fa-linkedin", "href": "https://www.linkedin.com/company/dialorbit/" },
+    { "icon": "fa-twitter", "href": "https://www.x.com/@dialorbit" },
+    { "icon": "fa-youtube", "href": "https://www.youtube.com/@DialOrbit" },
+    { "icon": "fa-instagram", "href": "https://www.instagram.com/dial.orbit" }
+  ],
+  "menu": [
+    {
+      "title": "Why IVR",
+      "items": [
+        { "title": "About Us", "href": "/about" },
+        { "title": "Our Products", "href": "/products" },
+        { "title": "Use Cases", "href": "/use-cases" },
+        { "title": "Our Blog", "href": "/our-blog" },
+        { "title": "Contact Us", "href": "/contact" }
+      ]
+    },
+    {
+      "title": "Our Products",
+      "items": [
+        { "title": "Orbit Connect", "href": "/products/orbit-connect" },
+        { "title": "Orbit Serve", "href": "/products/orbit-serve" },
+        { "title": "Orbit Flow", "href": "/products/orbit-flow" },
+        { "title": "Orbit Insight", "href": "/products/orbit-insight" }
+      ]
+    },
+    {
+      "title": "Information",
+      "items": [
+        { "title": "Resources", "href": "/resources" },
+        { "title": "Developer", "href": "/developer" },
+        { "title": "Api Reference", "href": "/api-reference" },
+        { "title": "Terms & Conditions", "href": "/terms-and-conditions" },
+        { "title": "Privacy Policy", "href": "/privacy-policy" },
+        { "title": "Refund Policy", "href": "/refund-policy" }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "title": "Contact Details",
+      "items": [
+        {
+          "type": "address",
+          "text": "Office No - OC1031, 10th Floor, Gaur City Center, Sector-4, Greater Noida West UP 201305",
+          "href": "https://maps.app.goo.gl/AMbyRrpAppmgp2xP9"
+        },
+        {
+          "type": "email",
+          "text": "info@dialorbit.com",
+          "href": "mailto:info@dialorbit.com"
+        },
+        {
+          "type": "phone",
+          "text": "+91-8587803156",
+          "href": "tel:+91-8587803156"
+        }
+      ]
+    },
+    {
+      "title": "Download Now",
+      "items": [
+        { "type": "link", "text": "IOS App", "href": "" },
+        { "type": "link", "text": "Android App", "href": "" }
+      ]
+    }
+  ],
+  "copyright": {
+    "text": "Dialorbit Private Limited All Rights Reserved"
+  }
+}

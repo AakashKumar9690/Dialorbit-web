@@ -1,0 +1,67 @@
+{
+  "apireference": [
+    {
+      "sectionStyle": "someStyle",
+      "images": {
+        "shapeRight": "/assets/images/others/shape1.png",
+        "mainImage": "/assets/images/others/08.png"
+      },
+      "altTexts": {
+        "shapeRight": "QLOUD",
+        "mainImage": "qloud"
+      },
+      "content": {
+        "title": "Api",
+        "titlespan": "Reference",
+        "subtitle": "Our API is the intelligent way to build high-quality voice communication apps.",
+        "description": "Welcome to the DialOrbit API Reference page. Here, you'll find comprehensive documentation to help you integrate DialOrbit’s IVR services into your applications. Our APIs provide easy access to features like call forwarding, SMS services, voice messaging, and more. Whether you're looking to automate customer interactions, manage alerts, or handle transactions, our APIs are built to ensure seamless and reliable communication. Explore the available endpoints for Call Forwarding, Two-Factor Authentication, Missed Call Service, and other functionalities. Each section provides details about request formats, response structures, and usage examples to guide you through the integration process. Our API is designed for flexibility, scalability, and security to support businesses of all sizes. If you need further assistance, consult our troubleshooting guides or reach out to our support team for personalized help. Start integrating DialOrbit’s advanced IVR solutions into your system today!"
+      },
+      "button": {
+        "text": "Explore To Know More",
+        "href": "/api-reference/api-docs"
+      }
+    }
+  ],
+  "help": [
+    {
+      "question": "What is DialOrbit IVR?",
+      "answer": "DialOrbit IVR is an advanced interactive voice response system that automates customer interactions, providing services such as call routing, transaction processing, and information retrieval, all without human intervention."
+    },
+    {
+      "question": "How can DialOrbit IVR improve customer service?",
+      "answer": "DialOrbit IVR enhances customer service by providing 24/7 automated support, reducing wait times, and ensuring customers are directed to the right department for faster resolution."
+    },
+    {
+      "question": "Is DialOrbit IVR customizable?",
+      "answer": "Yes, DialOrbit IVR is highly customizable. You can tailor the menus, prompts, and call routing logic to suit your business needs and improve user experience."
+    },
+    {
+      "question": "Can I integrate DialOrbit IVR with my existing CRM system?",
+      "answer": "Absolutely! DialOrbit IVR integrates seamlessly with various CRM systems, allowing you to track customer interactions and streamline data flow between the IVR and your CRM."
+    },
+    {
+      "question": "Does DialOrbit IVR support multilingual options?",
+      "answer": "Yes, DialOrbit IVR supports multiple languages, ensuring that you can offer a personalized experience to customers from different linguistic backgrounds."
+    },
+    {
+      "question": "Can I use DialOrbit IVR for payments?",
+      "answer": "Yes, DialOrbit IVR can handle secure payment processing by integrating with payment gateways, enabling customers to make payments via IVR securely."
+    },
+    {
+      "question": "How does DialOrbit IVR handle missed calls?",
+      "answer": "DialOrbit IVR offers a Missed Call Service feature that automatically logs and notifies you of missed calls, ensuring no customer query goes unnoticed."
+    },
+    {
+      "question": "Can DialOrbit IVR send automated notifications?",
+      "answer": "Yes, DialOrbit IVR can send SMS, email, or voice notifications for alerts such as transaction updates, booking confirmations, or service reminders."
+    },
+    {
+      "question": "How can I get started with DialOrbit IVR?",
+      "answer": "To get started, you can sign up for a free consultation or demo on the DialOrbit website. Our team will guide you through the setup and customization process."
+    },
+    {
+      "question": "Is DialOrbit IVR secure?",
+      "answer": "Yes, DialOrbit IVR employs advanced security protocols, including Two-Factor Authentication (2FA) and encryption, ensuring that all customer data and transactions are secure."
+    }
+  ]
+}

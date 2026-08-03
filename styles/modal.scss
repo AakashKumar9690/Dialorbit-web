@@ -1,0 +1,204 @@
+@import './variable.scss';
+
+
+
+@media (min-width: 992px) {
+
+    .modal-lg,
+    .modal-xl {
+        --bs-modal-width: 600px;
+    }
+}
+
+
+.custom-modal {
+    .modal-header {
+        .modal-title {
+            font-size: 18px;
+            font-weight: 500;
+        }
+    }
+
+    .modal-body {
+
+        ul.bottom-sec {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+
+            li {
+                font-size: 13px;
+                font-weight: 400;
+                cursor: pointer;
+                color: $secondary;
+                margin: auto;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
+
+
+// ---------------------------- Form Css ----------------------------- //
+
+form.modal-form {
+    label {
+        font-size: 14px;
+        font-weight: 400;
+        color: $dark;
+        margin-bottom: 3px;
+
+        span {
+            color: #ea4335;
+        }
+    }
+
+    input {
+        border-radius: 5px;
+        line-height: normal;
+        height: 40px;
+    }
+
+    select {
+        &:focus {
+            box-shadow: none;
+            border-color: $secondary;
+        }
+    }
+
+    .form-check-input {
+        width: 15px;
+        height: 15px;
+        border-radius: 0;
+        padding: 0;
+
+        &:hover {
+            border-color: $secondary;
+        }
+
+        &:focus {
+            border-color: $secondary;
+            box-shadow: none;
+        }
+
+        &:checked {
+            background-color: $secondary;
+            border-color: $secondary;
+        }
+    }
+
+    button {
+        display: flex;
+        margin: auto;
+        width: auto;
+
+        &:hover{
+            background-color: $primary;
+        }
+    }
+}
+
+
+// --------------------------- Auth Page Css ------------------------------ //
+
+.auth-page {
+    background: linear-gradient(to top, #010c3ae6 0%, #3e4e93e6 100%), url(/assets/images/common.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px 60px 60px 60px;
+
+    @media(max-width:576px){
+        padding: 60px 0px;
+    }
+
+    .main {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        width: 100%;
+
+        @media(max-width:991px){
+            align-items: normal;
+        }
+
+        @media (max-width:767px){
+            flex-wrap: wrap;
+        }
+
+        .first {
+            width: 60%;
+
+            @media(max-width:991px){
+                width: 50%;
+            }
+
+            @media(max-width:767px){
+                width: 100%;
+            }
+
+            .content {
+                h1 {
+                    font-size: 40px;
+                    margin-bottom: 20px;
+                    color: $secondary;
+                    line-height: normal;
+                }
+
+                h4 {
+                    font-size: 24px;
+                    font-weight: 400;
+                    margin-bottom: 10px;
+                    color: $secondary;
+                    line-height: normal;
+                }
+
+                ul{
+                    list-style: none;
+                    padding: 0;
+
+                    li{
+                        font-size: 14px;
+                        font-weight: 400;
+                        padding: 5px 0px;
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+
+                        svg{
+                            color: $secondary;
+                        }
+                    }
+                }
+            }
+        }
+
+        .second {
+            padding:20px 30px;
+            border-radius: 10px;
+            width: 40%;
+
+            @media(max-width:991px){
+                width: 50%;
+                height: fit-content;
+            }
+
+            @media(max-width:767px){
+                width: 100%;
+                height: fit-content;
+            }
+
+            .title {
+                font-size: 24px;
+                font-weight: 400;
+                color: $secondary;
+                margin-bottom: 15px;
+            }
+        }
+    }
+}

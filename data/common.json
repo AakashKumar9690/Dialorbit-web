@@ -1,0 +1,386 @@
+{
+  "usecases": [
+    {
+      "title": "Call Forwarding",
+      "description": "Automatically forward incoming calls to the right department or agent, ensuring that customers get the support they need quickly, even if the primary agent is unavailable.",
+      "image": "/assets/images/icon/use-cases/multi-level.png",
+      "wowDuration": "0.5s",
+      "link":"/use-cases/call-forwarding"
+    },
+    {
+      "title": "Cloud IVR",
+      "description": "Leverage a cloud-based IVR system that allows businesses to manage customer interactions efficiently without the need for on-premises hardware, ensuring scalability and flexibility.",
+      "image": "/assets/images/icon/use-cases/call-tracking.png",
+      "wowDuration": ".7s",
+      "link":"/use-cases/cloud-ivr"
+    },
+    {
+      "title": "Two-Factor Authentication",
+      "description": "Enhance security by requiring customers to verify their identity through an additional layer of authentication (e.g., OTP) during sensitive transactions or logins.",
+      "image": "/assets/images/icon/use-cases/automated.png",
+      "wowDuration": ".9s",
+      "link":"/use-cases/two-factor-authentication"
+    },
+    {
+      "title": "Alerts & Notifications",
+      "description": "Keep customers informed in real-time by sending automated alerts for various events, such as account changes, payment reminders, order updates, and emergency notifications.",
+      "image": "/assets/images/icon/use-cases/order-tracking.png",
+      "wowDuration": "1.1s",
+      "link":"/use-cases/alerts-and-notification"
+    },
+    {
+      "title": "SMS Marketing",
+      "description": "Use automated SMS campaigns to engage with customers by sending promotional offers, product updates, and special deals, thus boosting customer retention and sales.",
+      "image": "/assets/images/icon/use-cases/callcenter.png",
+      "wowDuration": "1.3s",
+      "link":"/use-cases/sms-marketing"
+    },
+    {
+      "title": "Voice API",
+      "description": "Integrate voice functionalities into your applications, allowing businesses to trigger automated calls for reminders, surveys, notifications, or customer support seamlessly.",
+      "image": "/assets/images/icon/use-cases/reminder.png",
+      "wowDuration": "1.5s",
+      "link":"/use-cases/voice-api"
+    },
+    {
+      "title": "Virtural Number",
+      "description": "Use virtual numbers to provide localized contact points, enhancing customer trust and accessibility while maintaining privacy and anonymity for your organization.",
+      "image": "/assets/images/icon/use-cases/click-call.png",
+      "wowDuration": "1.7s",
+       "link": "/use-cases/virtural-number"
+    },
+    {
+      "title": "SMS API",
+      "description": "Easily send bulk SMS messages from your applications, integrating it into your system to send personalized alerts, reminders, and updates to customers.",
+      "image": "/assets/images/icon/use-cases/store.png",
+      "wowDuration": "1.9s",
+       "link": "/use-cases/sms-api"
+    },
+    {
+      "title": "Click to Call",
+      "description": "Click to Call allows customers to easily connect with support or sales teams by clicking a button on a website or app. This feature streamlines communication and improves customer satisfaction by offering quick and direct access to assistance.",
+      "image": "/assets/images/icon/use-cases/dispatch.png",
+      "wowDuration": "2.1s",
+       "link": "/use-cases/click-to-call"
+    },
+    {
+      "title": "Missed Call Service",
+      "description": "Allow customers to initiate services by simply making a missed call, ensuring low-cost interaction and providing immediate responses like balance inquiries, requests for call backs, or service subscriptions.",
+      "image": "/assets/images/icon/use-cases/dispatch.png",
+      "wowDuration": "2.3s",
+       "link": "/use-cases/missed-call-service"
+    },
+    {
+      "title": "Auto Dialer",
+      "description": "Automate outbound calls for marketing, reminders, surveys, or customer support, ensuring high efficiency by reaching a large number of customers without manual dialing.",
+      "image": "/assets/images/icon/use-cases/dispatch.png",
+      "wowDuration": "2.5s",
+       "link": "/use-cases/auto-dialer"
+    }
+  ],
+  "clients": [
+    { "src": "/assets/images/clients/client-1.png", "alt": "Client 1" },
+    { "src": "/assets/images/clients/client-2.gif", "alt": "Client 2" },
+    { "src": "/assets/images/clients/client-3.jpg", "alt": "Client 3" },
+    { "src": "/assets/images/clients/client-4.jpg", "alt": "Client 4" },
+    { "src": "/assets/images/clients/client-5.png", "alt": "Client 5" },
+    { "src": "/assets/images/clients/client-6.jpg", "alt": "Client 6" },
+    { "src": "/assets/images/clients/client-7.jpg", "alt": "Client 7" },
+    { "src": "/assets/images/clients/client-8.png", "alt": "Client 8" },
+    { "src": "/assets/images/clients/client-9.png", "alt": "Client 9" }
+  ],
+  "testimonial": [
+    {
+      "id": 1,
+      "quote": "We are extremely pleased with the quality of your services and truly value your responsiveness and professionalism. Your reliability has helped us maintain happy and satisfied partners. Keep up the excellent work. ",
+      "image": "/assets/images/testimonial/girl.png",
+      "name": "Ankita Sharma",
+      "position": "",
+       "wowDelay": ".3s"
+    },
+    {
+      "id": 2,
+      "quote": "I had no trouble using the system, and it saved me time and the instructions were easy to follow, and I got results quickly.",
+      "image": "/assets/images/testimonial/woman.png",
+      "name": "VISHAKHA",
+      "position": "",
+       "wowDelay": ".6s"
+    },
+    {
+      "id": 3,
+      "quote": "Very friendly and always willing to go above and beyond to help. I would definitely recommend DialOrbit over other options in the market for IVR services.",
+      "image": "/assets/images/testimonial/boy.png",
+      "name": "ANUJ JAIN",
+      "position": "",
+       "wowDelay": ".9s"
+    },
+    {
+      "id": 4,
+      "quote": "The quality of DialOrbit Missed Call services was really impressive. We are looking forward to having a long term partnership with them.",
+      "image": "/assets/images/testimonial/man.png",
+      "name": "ROHAN SAXENA",
+      "position": "",
+       "wowDelay": "1.2s"
+    },
+    {
+      "id": 5,
+      "quote": "The IVR system was very easy to use. It helped me resolve my issue quickly without any hassle. The options were clear, and the process was smooth from start to finish. I appreciate the efficiency and would highly recommend this service to others.",
+      "image": "/assets/images/testimonial/boy.png",
+      "name": "AMAN GUPTA",
+      "position": "",
+       "wowDelay": "1.2s"
+    },
+    {
+      "id": 6,
+      "quote": "I was able to navigate the system without any confusion. The process was quick and efficient, and I received excellent support.",
+      "image": "/assets/images/testimonial/man.png",
+      "name": "MAYANK SINGH",
+      "position": "",
+       "wowDelay": "1.2s"
+    }
+  ],
+  "Pricing": {
+    "title1": "Price &",
+    "title2": " Plans",
+    "subtitle": "We offer a range of plans for Ultimate flexibility",
+    "monthly": [
+      {
+        "label": "Starter Plan",
+        "price": "₹ 199/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1.5"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.25"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": ".5s"
+      },
+      {
+        "label": "Basic Plan",
+        "price": "₹ 299/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1.4"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.22"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": "1s"
+      },
+      {
+        "label": "Advanced Plan",
+        "price": "₹ 399/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1.2"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.20"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": "1.5s"
+      },
+      {
+        "label": "Premiumn Plan",
+        "price": "₹ 499/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.15"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": "2s"
+      }
+    ],
+    "yearly": [
+      {
+        "label": "Starter Plan",
+        "price": "₹ 150/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1.5"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.25"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": ".5s"
+      },
+      {
+        "label": "Basic Plan",
+        "price": "₹ 250/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1.4"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.22"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": "1s"
+      },
+      {
+        "label": "Advanced Plan",
+        "price": "₹ 350/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1.2"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.20"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": "1.5s"
+      },
+      {
+        "label": "Premiumn Plan",
+        "price": "₹ 450/",
+        "features": [
+          {
+            "label": "Voice OTP",
+            "value": "₹ 1"
+          },
+          {
+            "label": "SMS OTP",
+            "value": "₹ 0.15"
+          },
+
+          "Custom Expiry Time",
+          "Inbound/Outbound OTP",
+          "Custom Voice Template",
+          "Custom SMS Template",
+          "Rest API",
+          "99% Up-Time"
+        ],
+        "duration": "2s"
+      }
+    ],
+    "accordionSections": [
+      {
+        "title": "Reducing Communication Costs",
+        "content": [
+          {
+            "label": "Free Calls",
+            "values": ["200 Min", "350 Min", "500 Min", "725 Min"],
+            "description": "Number of projects you can create"
+          },
+          {
+            "label": "Free SMS",
+            "values": ["0", "700", "1000", "1450"],
+            "description": "Amount of storage provided"
+          },
+          {
+            "label": "MMS",
+            "values": ["", "", "", ""],
+            "icon": ["yes", "yes", "yes", "yes"],
+            "description": "Amount of storage provided"
+          },
+          {
+            "label": "Forward-To-device",
+            "values": ["", "", "", ""],
+            "icon": ["no", "yes", "no", "yes"],
+            "description": ""
+          }
+        ]
+      },
+      {
+        "title": "Increasing Agent Productivity",
+        "content": [
+          {
+            "label": "Blog Submission",
+            "values": ["Yes", "Yes", "Yes", "Yes"],
+            "description": ""
+          }
+        ]
+      },
+      {
+        "title": "Automating Workflows",
+        "content": [
+          {
+            "label": "Logo Optimization",
+            "values": ["Yes", "Yes", "Yes"],
+            "description": ""
+          }
+        ]
+      },
+      {
+        "title": "Tracking Team Performance",
+        "content": [
+          {
+            "label": "Logo Optimization",
+            "values": ["Yes", "Yes", "Yes"],
+            "description": ""
+          }
+        ]
+      }
+    ]
+  }
+}
